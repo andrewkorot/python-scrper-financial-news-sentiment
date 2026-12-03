@@ -1,12 +1,31 @@
 ticker,date,time,headline,sentiment_score,sentiment_label,finbert_label,finbert_confidence
-AAPL,2026-12-02,12:00AM,"Warren Buffett dies: Tributes and reactions mourning the 'Oracle of Omaha' pour in from Greg Abel, Tim Cook, and others",0.0,neutral,neutral,0.9011
+AAPL,2026-12-03,03:32AM,"Tech Majors Commit To New Encryption Standard After Govt Push  Musk Calls It Very Important, Cloudflare CEO Says Do Not Ignore",0.21878787878787878,positive,neutral,0.7851
+AAPL,2026-12-03,01:54AM,BB Stock Eyes Best Year Since 2003: Traders See A BlackBerry Payday In Trumps Push To Guard US Secrets,1.0,positive,positive,0.8892
+AAPL,2026-12-03,12:56AM,"Apple plans OLED iPad Air expansion for 2027, but demand outlook is more cautious",0.5,positive,neutral,0.5948
+AAPL,2026-12-03,12:31AM,US tech companies tell organizations to migrate to advanced encryption 'as soon as possible',0.2,positive,neutral,0.7705
+AAPL,2026-12-02,11:10PM,Apple reportedly faces repair-parts shortages for iPhone Duo amid display complaints,0.0,neutral,negative,0.9708
+AAPL,2026-12-02,03:30PM,What if a data center wasn't ugly? Go inside the Silicon Valley data center hiding in plain sight.,-0.2785714285714285,negative,neutral,0.7757
+AAPL,2026-12-02,03:21PM,"Finding Value: Investing Lessons from Warren Buffett, According to CIOs",0.0,neutral,neutral,0.8669
+AAPL,2026-12-02,11:59AM,Wall Street Is Betting Big on 2027. What Would Warren Buffett Do?,0.0,neutral,neutral,0.9111
+AAPL,2026-12-02,11:36AM,Nasdaq-100 heads for worst day in more than a week,-0.25,negative,negative,0.907
+AAPL,2026-12-02,11:21AM,From a failing textile mill to a trillion-dollar conglomerate: how Warren Buffett built Berkshire Hathaway,0.0,neutral,neutral,0.8754
+AAPL,2026-12-02,10:02AM,OpenAI accuses Apple of sabotaging its hardware plans by flexing its supply chain muscle,0.0,neutral,negative,0.9497
+AAPL,2026-12-02,09:00AM,"Warren Buffett dies: Tributes mourning the 'Oracle of Omaha' pour in from Greg Abel, Tim Cook, and others",0.0,neutral,neutral,0.8881
+AAPL,2026-12-02,08:59AM,"Apple Wins UK Supreme Court Appeal Over $502M Patent Fee, Fresh Royalty Review Ordered",0.3,positive,negative,0.8143
+AAPL,2026-12-02,08:25AM,The deals that shaped Warren Buffetts legacy,0.0,neutral,neutral,0.8989
+AAPL,2026-12-02,08:00AM,"Warren Buffett dies: Tributes and reactions mourning the 'Oracle of Omaha' pour in from Greg Abel, Tim Cook, and others",0.0,neutral,neutral,0.9011
+AAPL,2026-12-02,08:00AM,Apple overturned $502 million U.K. patent fee in Supreme Court win over Optis,0.8,positive,positive,0.6782
+AAPL,2026-12-02,07:47AM,The Stock Market's Fitting Tribute to Warren Buffett,0.5,positive,neutral,0.8026
+AAPL,2026-12-02,05:13AM,Apple wins appeal against $502 million lump sum in UK patent dispute with Optis,0.3,positive,negative,0.8755
+AAPL,2026-12-02,04:28AM,Microsoft CEO Satya Nadella honors Warren Buffett,0.0,neutral,neutral,0.9018
+AAPL,2026-12-02,04:22AM,Apple chair and former CEO Tim Cook says Buffett was 'one of a kind',0.3,positive,neutral,0.9179
+AAPL,2026-12-02,03:13AM,"Warren Buffett dies aged 96, leaving behind a towering legacy in global investing",-0.16666666666666666,negative,neutral,0.8979
+AAPL,2026-12-02,01:22AM,Michael Burry Says I Will Short PANW Today After Waiting For Better Entry  Insiders Line Up Over $19M In Share Sales,0.25,positive,neutral,0.5048
 AAPL,2026-12-01,10:15PM,"Rapid Recap: From Tim Cook to Jamie Dimon, tributes pour in for Warren Buffett",0.0,neutral,neutral,0.8882
 AAPL,2026-12-01,08:54PM,"Tim Cook, Jamie Dimon, Bill Gates, and More Pay Tribute to Warren Buffett",0.5,positive,neutral,0.9226
 AAPL,2026-12-01,08:31PM,Paying cash and swimming naked: Warren Buffetts words of wisdom,0.0,neutral,neutral,0.9072
 AAPL,2026-12-01,07:57PM,Business Titans and Politicians Pay Tribute to Warren Buffett,0.0,neutral,neutral,0.8947
-AAPL,2026-12-01,07:43PM,Microsoft CEO Satya Nadella honors Warren Buffett,0.0,neutral,neutral,0.9018
 AAPL,2026-12-01,07:22PM,"Apple expands OpenAI trade secrets claim to 481, targets hardware chief Tang Tan",0.0,neutral,neutral,0.8349
-AAPL,2026-12-01,07:14PM,Apple chair and former CEO Tim Cook says Buffett was 'one of a kind',0.3,positive,neutral,0.9179
 AAPL,2026-12-01,07:14PM,"Warren Buffett: Tributes and reactions mourning the 'Oracle of Omaha' pour in from Greg Abel, Tim Cook, and others",0.0,neutral,neutral,0.9026
 AAPL,2026-12-01,06:37PM,"Warren Buffett Dies At 96 After Building Berkshire Into A $1.2 Trillion Giant: Wall Street, Retail Pays Tribute To Oracle Of Omaha",0.0,neutral,neutral,0.908
 AAPL,2026-12-01,04:13PM,"Nvidia, Broadcom lead $500B rally as chips get their best start to December in nearly 30 years",0.55,positive,positive,0.8762
@@ -80,25 +99,25 @@ AAPL,2026-11-21,07:47PM,"5 big analyst AI moves: Nvidia downgrade, Anthropic see
 AAPL,2026-11-20,11:00PM,Startup sues Apple in India over tap-to-share contacts feature,0.0,neutral,negative,0.944
 AAPL,2026-11-20,07:46PM,Has AI's honeymoon ended on Wall Street?,0.0,neutral,negative,0.6206
 AAPL,2026-11-20,04:53PM,Apple's secret AI agent shows John Ternus is done sitting out the AI race,-0.4,negative,neutral,0.8447
-AAPL,2026-11-20,04:46PM,Anthropic's IPO Is Triggering a Selloff. How to Play It Now.,0.0,neutral,neutral,0.748
-AAPL,2026-11-20,03:21PM,Major Indexes Dragged as Tech Selloff Intensifies,0.0625,positive,negative,0.924
-AAPL,2026-11-20,03:01PM,Would be unprecedented to see final bottom on S&P with Apple where it is: BTIG's Jonathan Krinsky,0.3,positive,neutral,0.542
-AAPL,2026-11-20,12:21PM,One Potential Factor Weighing on Meta Shares Today: a Job Posting at Apple,0.0,neutral,negative,0.9509
-AAPL,2026-11-20,11:18AM,Asia Offers Explosive Innovation at Bargain Prices. 16 Stock Picks From Our Roundtable Experts.,0.1,positive,neutral,0.5718
-AAPL,2026-11-20,11:16AM,Anthropic shares slide towards IPO price as AI investors reassess valuation,0.0,neutral,negative,0.925
-AAPL,2026-11-20,10:49AM,Bloomberg Report Signals Apple Has Joined the AI Agent Race,0.0,neutral,neutral,0.8485
-AAPL,2026-11-20,10:48AM,Banks race to patch vulnerabilities amid amplified tech outage risk,0.0,neutral,negative,0.8532
-AAPL,2026-11-20,07:48AM,343 Companies Report $28.5 Billion In Trump Tariff Refunds. Here's Where The Money Is Going.,0.0,neutral,neutral,0.8671
-AAPL,2026-11-20,06:30AM,Tokenized Stocks Are Weird. Regular Stocks May Be Weirder.,-0.25,negative,neutral,0.7958
-AAPL,2026-11-20,03:58AM,"Dean Of Valuation Says Nvidia Is 30% Below Fair Value, Waits For $140  Calls Jensen Huang Great CEO, But Human",0.5,positive,negative,0.6009
-AAPL,2026-11-20,03:29AM,Tech takes a beating as Anthropic surge fails to ease AI worries,-0.5,negative,negative,0.8493
-AAPL,2026-11-19,06:51PM,Apple May Try to Challenge Meta for Personal Agent Supremacy,0.0,neutral,neutral,0.8477
-AAPL,2026-11-19,06:01PM,"S&P 500, Nasdaq, Dow End Lower As Anthropic Trading Debut Fails To Provide Adequate Confidence   ANT, META, AAPL, GME In Focus",-0.08333333333333334,negative,negative,0.9599
-AAPL,2026-11-19,05:01PM,Anthropic Closes Up 17% While Nasdaq Falls; Mohamed El-Erian Calls It Making Room For AI,0.0,neutral,positive,0.6741
-AAPL,2026-11-19,04:54PM,Intuit Stock Tumbles After Earnings Beat. It's Selling Mailchimp.,0.0,neutral,negative,0.9267
-AAPL,2026-11-19,03:44PM,Nvidia Up 8.9% After a Strong Anthropic IPO? Thats What Tilts New Investing Tool Modeled,0.2848484848484848,positive,positive,0.6826
-AAPL,2026-11-19,02:19PM,"Walmart, Costco see some panic-buying after tech outages",0.0,neutral,negative,0.4308
-AAPL,2026-11-19,01:55PM,Apples head of iPhone camera software retires after eight years - Bloomberg,0.0,neutral,neutral,0.6959
+TSLA,2026-12-03,03:20AM,Gas turbine delays boost SOFC advantage toward GW-scale deployment,0.0,neutral,positive,0.9177
+TSLA,2026-12-03,02:31AM,"Tesla reportedly scraps AI4.5 vehicle chip, leaving gap in self-driving hardware roadmap",0.0,neutral,negative,0.8742
+TSLA,2026-12-03,01:50AM,"OpenAI reverses course, keeps GPT-6 models on SpaceX's Grok Build",0.0,neutral,neutral,0.8268
+TSLA,2026-12-02,10:14PM,Tesla Reportedly Axes Car Chip Over Memory Snag And Eyes Intel Backup  BofA Sees 20% SpaceX Deal Premium,0.0,neutral,neutral,0.6416
+TSLA,2026-12-02,04:18PM,"A look at Warren Buffett's life as an investor and philanthropist, by the numbers",0.0,neutral,neutral,0.9368
+TSLA,2026-12-02,02:55PM,Tesla Could Use Intel AI Chips for Its Self-Driving Cars and Robots,0.0,neutral,neutral,0.839
+TSLA,2026-12-02,02:19PM,"Tesla, Google and Amazon are duking it out with robotaxis on the streets of Miami",0.0,neutral,neutral,0.8539
+TSLA,2026-12-02,12:42PM,Intel Stock Gets Snagged in Report of Delay at Elon Musk's Chip-Making Operation,0.0,neutral,negative,0.9584
+TSLA,2026-12-02,11:04AM,"Uber-Backed Motional Goes Fully Driverless In Las Vegas, Weeks After Uber's San Francisco Bay Area Trials",0.0,neutral,neutral,0.632
+TSLA,2026-12-02,10:53AM,"Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says",-0.4,negative,neutral,0.9294
+TSLA,2026-12-02,09:54AM,Intel gains potential Tesla chipmaking business as Musks Terafab hits delays,0.0,neutral,positive,0.9241
+TSLA,2026-12-02,09:26AM,"Teslas China-Made EV Sales Snap 12-Month Growth Streak In November, But 2026 Volumes So Far Already Exceed FY2025 Deliveries",0.1,positive,positive,0.9171
+TSLA,2026-12-02,09:21AM,"SpaceX-Tesla Merger May Be Surprisingly Easy to Pull Off, Merger Expert Says",0.43333333333333335,positive,neutral,0.7702
+TSLA,2026-12-02,08:31AM,Tesla To Release Cybercab In Miami; Stock Dips,0.0,neutral,negative,0.9538
+TSLA,2026-12-02,07:36AM,My first Tesla Cybercab ride was nearly flawless  even when an accident blocked the road,0.625,positive,neutral,0.5641
+TSLA,2026-12-02,06:50AM,How Much Could SpaceX Pay for Tesla Stock in a Merger?,0.2,positive,neutral,0.9364
+TSLA,2026-12-02,06:30AM,Texas Is a Capitalist Paradise. What Happens Now?,0.0,neutral,neutral,0.8302
+TSLA,2026-12-02,12:52AM,Cathie Woods ARK Sells Tesla And Buys SpaceX  Tesla Influencer Says A Merger Could Put 5 Musk Bets In One Stock,0.0,neutral,neutral,0.8793
+TSLA,2026-12-02,12:25AM,"Cathie Woods Ark Invest Snaps Up $6.1M In Robinhood After HOOD Stock Rebounds, Trims Tech Names",0.0,neutral,positive,0.8344
 TSLA,2026-12-01,05:54PM,"S&P 500, Nasdaq Gain On Support From Revival In AI Trade  AMD, NVDA, TSLA, CBRS In Focus",0.0,neutral,positive,0.9221
 TSLA,2026-12-01,04:10PM,"Tesla stock closes at a 5-month high, fueled by SpaceX merger talk",0.16,positive,positive,0.5675
 TSLA,2026-12-01,04:10PM,"Tesla stock closes at 5-month high, fueled by SpaceX merger talk",0.16,positive,positive,0.7837
@@ -180,25 +199,14 @@ TSLA,2026-11-24,07:38PM,China's brain-computer interface ambitions go beyond Neu
 TSLA,2026-11-24,07:12PM,"S&P 500, Nasdaq End Lower As AI Jitters Resurface With Nvidias Governance Issues And Talks Of Fresh Import Tariffs   NVDA, DELL, TSLA, TGTX In Focus",0.3,positive,negative,0.9423
 TSLA,2026-11-24,04:55PM,RBC Expects SpaceX-Tesla Deal Announcement By Early 2027  Notes TSLA Shareholders May Accept Combination Without Large Premium,0.15714285714285714,positive,neutral,0.7795
 TSLA,2026-11-24,04:23PM,"Elon Musk, Not Investors, Would Come Out Ahead in a SpaceX-Tesla Merger",0.0,neutral,neutral,0.8928
-TSLA,2026-11-24,02:10PM,Tesla robotaxi business valued at $80B in updated UBS model,0.0,neutral,neutral,0.8533
-TSLA,2026-11-24,01:28PM,"Tesla has a 'legitimate multitrillion-dollar opportunity' in robotaxis, says former skeptic",0.0,neutral,positive,0.8236
-TSLA,2026-11-24,01:16PM,"Teslas Robotaxi Business Could Generate $3-4B In Annual Recurring Revenue By 2027-End, Says Seaport Global",0.0,neutral,positive,0.6824
-TSLA,2026-11-24,11:06AM,Tesla Robotaxi Rival Starts Road Tests Without A Safety Monitor,0.0,neutral,neutral,0.863
-TSLA,2026-11-24,10:10AM,"Lucid, Uber Edge Closer To Taking On Teslas Robotaxis  Public Launch Targeted For Q1 2027",0.0,neutral,positive,0.8593
-TSLA,2026-11-24,10:00AM,Have robotaxis hit a tipping point? Wall Street and experts are split.,0.0,neutral,negative,0.7018
-TSLA,2026-11-24,09:48AM,Tesla and SpaceX assemble deal teams for a merger that could give Musk majority control,0.0,neutral,neutral,0.6772
-TSLA,2026-11-24,09:30AM,Taking On Tesla Again: Lucid and Its Partners Begin Driverless Robo-Taxi Tests.,0.0,neutral,neutral,0.898
-TSLA,2026-11-24,08:46AM,"Tesla, SpaceX Reportedly Pick Board Members To Negotiate Elon Musk's Mega Merger",0.0,neutral,neutral,0.9143
-TSLA,2026-11-24,08:45AM,Why Tesla-SpaceX Merger Talks Face More Friction Than People Assume,0.5,positive,neutral,0.8087
-TSLA,2026-11-24,08:39AM,SpaceX-Tesla: The directors negotiating the biggest merger ever,0.0,neutral,neutral,0.9098
-TSLA,2026-11-24,07:20AM,Tesla Stock Drops as Mercedes-Benz Enters the Self-Driving Race,0.0,neutral,negative,0.9462
-TSLA,2026-11-24,06:19AM,SpaceX and Tesla Directors Hold Talks Over Potential US$3.5 Trillion Merger,0.0,neutral,neutral,0.8164
-TSLA,2026-11-24,03:00AM,Tesla And SpaceX Reportedly Name 5 Directors To Lead Merger Discussions  Investor Says Talks Are Moving At Warp Speed,0.0,neutral,neutral,0.9176
-TSLA,2026-11-24,01:23AM,"SpaceX, Tesla directors negotiate potential $3.5 trillion merger, FT reports",0.0,neutral,neutral,0.8727
-TSLA,2026-11-24,12:53AM,"Europe new car registrations rise 3.4% in Oct as EV, hybrids maintain lead- ACEA",0.13636363636363635,positive,positive,0.9353
-TSLA,2026-11-23,09:12PM,TSLA And SPCX Rally As Musk Cheers Huangs Return  Analyst Flags Nvidias Push To Send SpaceX More Chips,0.5,positive,positive,0.5573
-TSLA,2026-11-23,08:04PM,Commentary: What are the cards Tesla and South Korean battery makers hold in US LFP race,0.0,neutral,neutral,0.9479
-TSLA,2026-11-23,04:47PM,Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal,0.0,neutral,positive,0.5432
+GOOGL,2026-12-03,02:54AM,Meta reportedly eyes TPU lease worth billions of dollars from Crux AI,0.3,positive,neutral,0.8994
+GOOGL,2026-12-02,09:19PM,AWS takes aim at Google with Trainium sales,0.0,neutral,neutral,0.9163
+GOOGL,2026-12-02,09:09PM,Google commits US$17 billion to Georgia data center campus as county tightens rules,-0.1,negative,neutral,0.6198
+GOOGL,2026-12-02,04:07PM,Anthropic: Historic Growth & A Bullish IPO Setup,0.0,neutral,positive,0.9232
+GOOGL,2026-12-02,03:10PM,These are the names supporting another day in the green for the blue-chip Dow,0.024999999999999994,neutral,neutral,0.8917
+GOOGL,2026-12-02,11:59AM,Wall Street Is Betting Big on 2027. What Would Warren Buffett Do?,0.0,neutral,neutral,0.9111
+GOOGL,2026-12-02,09:20AM,Broadcom Earnings Get a Whole Lot More Important With Nvidia in Washington's Crosshairs,0.3666666666666667,positive,neutral,0.7668
+GOOGL,2026-12-02,06:19AM,"What's Ahead for Berkshire After Buffett's Death: Dividend, More Buybacks, Earnings Calls?",0.5,positive,neutral,0.8601
 GOOGL,2026-12-01,08:07PM,Review & Preview: Warren Buffett Dies at 96,0.0,neutral,neutral,0.8742
 GOOGL,2026-12-01,04:30PM,Parents are suing Google to strip its AI tools from schools,0.0,neutral,negative,0.8794
 GOOGL,2026-12-01,10:36AM,Amazon Plans to Borrow $13 Billion as AI Spending Mounts,0.0,neutral,neutral,0.8969
@@ -291,11 +299,3 @@ GOOGL,2026-11-17,04:55PM,Nvidia's Data Center Sales Breakdown,-0.1,negative,neut
 GOOGL,2026-11-17,03:16PM,Only two 'Magnificent Seven' stocks have managed to beat the S&P 500 since the start of 2025,0.5,positive,positive,0.803
 GOOGL,2026-11-17,02:46PM,Apple users report service interruptions - the latest in a series of tech outages,0.5,positive,negative,0.9648
 GOOGL,2026-11-17,12:43PM,Huang would 'be honored' to return as Nvidia CEO after affair scandal forced him out,-0.30000000000000004,negative,neutral,0.7176
-GOOGL,2026-11-17,12:26PM,How Amazon and Google Could Own $400 Billion of Anthropic Stock,0.6,positive,neutral,0.9306
-GOOGL,2026-11-17,12:02PM,"If you own a Nasdaq-100 fund, you'll own Anthropic shares after 15 trading days - whether you want to or not",0.6,positive,neutral,0.9494
-GOOGL,2026-11-17,11:34AM,Alphabet's Isomorphic Labs raised $5 billion in Series C funding for AI drug design,0.0,neutral,positive,0.692
-GOOGL,2026-11-17,10:00AM,Nvidia's influence on the S&P 500 is enormous,0.0,neutral,neutral,0.9263
-GOOGL,2026-11-17,07:08AM,Tesla's Robo-Taxi Progress Isn't Enough to Move the Stock,0.0,neutral,neutral,0.756
-GOOGL,2026-11-17,06:30AM,Nvidia earnings are just hours away. Jensen Huang's exit raises the stakes - live updates,0.13636363636363635,positive,neutral,0.7374
-GOOGL,2026-11-17,01:46AM,HBMs beyond Nvidia: Why Samsung has the most to gain from Jensen's exit,0.5,positive,neutral,0.9095
-GOOGL,2026-11-16,10:13PM,Samsung's AI glasses take on Meta with December launch,0.0,neutral,neutral,0.6444
