@@ -1,4 +1,7 @@
 ticker,date,time,headline,sentiment_score,sentiment_label,finbert_label,finbert_confidence
+AAPL,2026-12-04,05:54PM,Warren Buffett: How He Did It,0.0,neutral,neutral,0.9342
+AAPL,2026-12-04,04:57PM,"Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX",0.0,neutral,positive,0.5046
+AAPL,2026-12-04,02:48PM,"Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets",0.0,neutral,negative,0.939
 AAPL,2026-12-04,11:08AM,Why a mysterious math breakthrough has tech firms scrambling to protect your data,0.0,neutral,neutral,0.7483
 AAPL,2026-12-04,10:52AM,"UBS Sees Opportunities In Cybersecurity, AI Companies, But Says Valuations Warrant Selectivity",0.0,neutral,neutral,0.5909
 AAPL,2026-12-04,10:34AM,Anthropic Gets Fast-Tracked Into The Nasdaq-100 Just Weeks After Its IPO. Elon Musk's SpaceX Got The Same Treatment.,0.0,neutral,neutral,0.8559
@@ -96,9 +99,13 @@ AAPL,2026-11-27,04:29PM,"S&P 500, Nasdaq End Best Week In Over A Year As AI Opti
 AAPL,2026-11-27,03:41PM,AI Chip Stocks Swung WildlyWhile Warren Buffetts Apple Climbed 26%,0.0,neutral,positive,0.5516
 AAPL,2026-11-27,03:13PM,OpenAI Reportedly Fires Back At Apple Over Trade Secrets And Hardware Suppliers,0.0,neutral,negative,0.9408
 AAPL,2026-11-27,10:18AM,Apple Stock Isn't Just an Anti-AI Haven. It's an All-Purpose Winner.,0.0,neutral,neutral,0.8348
-AAPL,2026-11-27,08:41AM,Apple gains smartphone share as memory crunch squeezes budget Android phones,0.0,neutral,negative,0.6092
-AAPL,2026-11-27,03:01AM,Airbnb CEO Brian Chesky says staff call him a control freakbut that he learned it from Apples Steve Jobs,0.0,neutral,neutral,0.7962
-AAPL,2026-11-26,09:47AM,Michael Burry exits Nasdaq-100 short,0.0,neutral,neutral,0.9069
+TSLA,2026-12-04,05:58PM,"S&P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin   NVDA, TSLA, IBM, ANT In Focus",0.0,neutral,negative,0.9609
+TSLA,2026-12-04,04:57PM,"Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX",0.0,neutral,positive,0.5046
+TSLA,2026-12-04,03:46PM,Elon Musk Floats Idea Of Cybertruck V2 Made With Optimus And Superintelligence: TSLA Stock Slips,0.0,neutral,neutral,0.9338
+TSLA,2026-12-04,03:00PM,"Elon Musk's Tesla-SpaceX Merger Could Dilute SpaceX Shareholders by Up to 50%, Says Paul Kedrosky",0.0,neutral,negative,0.61
+TSLA,2026-12-04,01:15PM,Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount,0.0,neutral,neutral,0.467
+TSLA,2026-12-04,12:09PM,"Tesla's Optimus V3 robot is 8 months late, and Musk still isn't saying when we'll see it",-0.3,negative,neutral,0.8946
+TSLA,2026-12-04,11:52AM,"Starmind Could Help SPCX Stock Double In Value, Says Bernstein  Firm Sees SpaceX Revenue At $792B In 2031",-0.1,negative,positive,0.9443
 TSLA,2026-12-04,11:21AM,What a combined Tesla and SpaceX would look like in one chart,0.0,neutral,neutral,0.934
 TSLA,2026-12-04,10:15AM,Tesla CEO Elon Musk warns of Cybercab risks: 'Taxi life is a hard life',-0.2916666666666667,negative,negative,0.9401
 TSLA,2026-12-04,09:24AM,Kraken launches U.S.-regulated single-stock perpetual futures on Kraken Pro,0.0,neutral,neutral,0.9266
@@ -192,13 +199,12 @@ TSLA,2026-12-01,03:09AM,Cathie Wood Defends Tesla Chair Robyn Denholm Ahead Of S
 TSLA,2026-11-30,08:42PM,Michael Burry Wants No Part Of A Tesla-SpaceX Merger  Kimbal Musk Says Deal Could Create An AI Winner,0.2,positive,neutral,0.8083
 TSLA,2026-11-30,06:41PM,"Commentary: TSMC's US build-out widens with Texas filing, Terafab talks; testing cost recovery, Taiwan's edge",0.0,neutral,positive,0.9368
 TSLA,2026-11-30,06:29PM,Wall Street Split: Ives Calls Potential TSLA-SPCX Merger Positive For Both Names; Gerber Says It Will Be A Wash,0.11363636363636363,positive,positive,0.9199
-TSLA,2026-11-30,05:49PM,"SpaceX and Tesla Near Record Merger That Would Combine 30,000 Bitcoin",0.1,positive,positive,0.7613
-TSLA,2026-11-30,04:16PM,US stocks climb as tech firms extend recovery,0.0,neutral,negative,0.4438
-TSLA,2026-11-30,04:04PM,Tesla Upgraded For 'Speeding Toward A Merger' With SpaceX,0.0,neutral,positive,0.4982
-TSLA,2026-11-30,03:48PM,TeslaSpaceX merger premium scenarios: what Tesla holders could gain,0.0,neutral,neutral,0.9469
-TSLA,2026-11-30,03:31PM,"Top Analyst Reports for Tesla, GE Vernova & Vertex",0.5,positive,neutral,0.9392
-TSLA,2026-11-30,02:47PM,A SpaceX-Tesla merger would finally give Musk the control he seeks,0.0,neutral,neutral,0.7655
-TSLA,2026-11-30,02:18PM,"Tesla-SpaceX merger: Key synergies, opportunities and risks for investors",0.0,neutral,neutral,0.7504
+GOOGL,2026-12-05,05:00AM,You Can Use Market Volatility to Save on Taxes. Here's How.,0.0,neutral,neutral,0.9213
+GOOGL,2026-12-04,05:50PM,We Found a Use for AI: SEC Filings,-0.1,negative,neutral,0.8972
+GOOGL,2026-12-04,02:57PM,"NVIDIA Corp., Microsoft share losses lead Dow's 325-point drop",0.0,neutral,negative,0.9253
+GOOGL,2026-12-04,02:03PM,Google Drops the Biggest Clue Yet That It Is Bringing Ads to Gemini,0.0,neutral,neutral,0.6158
+GOOGL,2026-12-04,12:37PM,"Dow's 185-point drop led by losses for NVIDIA Corp., Microsoft shares",0.0,neutral,negative,0.9686
+GOOGL,2026-12-04,12:11PM,"The biggest corporate espionage cases in US history, from Huawei to Waymo",0.0,neutral,neutral,0.8491
 GOOGL,2026-12-04,11:11AM,No Single Person Will Ever Replace Warren Buffett,0.03571428571428571,neutral,neutral,0.9196
 GOOGL,2026-12-04,10:17AM,TeraWulf Plans $5B Bond Sale to Fund Anthropic Data Center in Kentucky,-0.1,negative,neutral,0.8743
 GOOGL,2026-12-03,10:04PM,US administration officials met with signers of AI accord on Thursday,0.0,neutral,neutral,0.7767
@@ -293,9 +299,3 @@ GOOGL,2026-11-19,10:58AM,Why Anthropic Won't Be the Next Apple or Amazon,0.0,neu
 GOOGL,2026-11-19,09:51AM,"Dow up 133 points on gains in shares of Alphabet Inc. Cl A, NVIDIA Corp.",0.0,neutral,positive,0.8593
 GOOGL,2026-11-19,09:05AM,Q&A: An AI Lab Prices Above Its Range and Debuts on Nasdaq Today,0.0,neutral,neutral,0.4791
 GOOGL,2026-11-19,08:50AM,Pony AI Results Show Just How Big Tesla's Robo-Taxi Fleet Needs to Get,0.0,neutral,neutral,0.7344
-GOOGL,2026-11-19,08:30AM,Anthropic is committed to spending more than $900 billion on computing power,0.5,positive,neutral,0.6469
-GOOGL,2026-11-19,07:59AM,Anthropic IPO Highlights Something Weird About the AI Industry,-0.5,negative,neutral,0.6608
-GOOGL,2026-11-19,07:45AM,Anthropic Stock Market Debut Will Change the AI Trade Forever,0.0,neutral,neutral,0.6544
-GOOGL,2026-11-19,07:37AM,"Anthropic is getting a $26 billion boost from Nvidia, Google and other tech giants",-0.125,negative,positive,0.9272
-GOOGL,2026-11-19,07:14AM,Google Stock Is in a Slump. 2 Reasons the Comeback Could Start Today.,0.0,neutral,negative,0.957
-GOOGL,2026-11-19,06:33AM,Early Anthropic Winners Start to Emerge,0.1,positive,neutral,0.772
