@@ -1,4 +1,17 @@
 ticker,date,time,headline,sentiment_score,sentiment_label,finbert_label,finbert_confidence
+AAPL,2026-12-11,04:31PM,"Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",0.0,neutral,negative,0.9059
+AAPL,2026-12-11,03:54PM,A Look at Stock Concentration,0.0,neutral,neutral,0.9278
+AAPL,2026-12-11,03:29PM,How the Fed just crushed the stock market,-0.1,negative,neutral,0.6094
+AAPL,2026-12-11,02:52PM,"Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",0.0,neutral,negative,0.813
+AAPL,2026-12-11,01:01PM,Amazon's rocket deals show why catching up to SpaceX's Starlink will be so hard,0.15416666666666665,positive,neutral,0.8226
+AAPL,2026-12-11,12:52PM,Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps,0.0,neutral,negative,0.9525
+AAPL,2026-12-11,12:27PM,Wall St tumbles as renewed AI fears jolt tech shares; rate-hike bets build,0.0,neutral,negative,0.9354
+AAPL,2026-12-11,11:07AM,Big Tech ETF drops as Nvidia shares slump,0.0,neutral,negative,0.938
+AAPL,2026-12-11,07:10AM,Retail investors have a lot of AI exposure,0.0,neutral,neutral,0.8121
+AAPL,2026-12-11,05:45AM,"Stock Futures Fall After Fed Decision  AAPL, ADBE, AVGO In Focus",0.0,neutral,negative,0.8648
+AAPL,2026-12-11,03:34AM,Apple And GTA 6 Maker Take-Two Are Among This Analysts December Stocks To Sell  Heres Why,0.0,neutral,neutral,0.8227
+AAPL,2026-12-11,02:17AM,"TSMC November Sales Jumps 64%, But Stock Keeps Sliding",0.0,neutral,positive,0.7073
+AAPL,2026-12-09,10:47PM,"Estimating Apple Services Revenue Mix, Apple Services Gross Margin Breakdown, Services Revenue Growth Mix",0.0,neutral,neutral,0.9171
 AAPL,2026-12-09,01:32PM,The 'Magnificent Seven' are not being punished equally by investors. Here's the latest.,0.5,positive,neutral,0.8971
 AAPL,2026-12-09,12:01PM,Apple's iPhone $250M settlement claim deadline is coming up,0.0,neutral,neutral,0.4915
 AAPL,2026-12-09,10:15AM,"Apple Could Be Synopsys' Unnamed AI Customer, Says Citi: 'IP Issues Weighing On SNPS Are Behind Us'",-0.4,negative,negative,0.7102
@@ -86,30 +99,34 @@ AAPL,2026-12-03,08:01AM,Crypto stocks slide as quantum and cybersecurity shares 
 AAPL,2026-12-03,06:51AM,Why Is Palo Alto Networks Stock Surging Today?,0.0,neutral,neutral,0.8233
 AAPL,2026-12-03,06:47AM,HSBC India launches Apple Pay for credit card customers,0.0,neutral,neutral,0.8223
 AAPL,2026-12-03,06:34AM,"Bitcoin Crashes Below $54K To Two-Year Low, $1.8B In Crypto Liquidations Hit Traders: Arthur Hayes Says Rip Up Your Charts",0.0,neutral,negative,0.8719
-AAPL,2026-12-03,06:09AM,"Cybersecurity Stocks Surge As Apple, Google And Other Tech Giants Back Encryption Upgrades Amid AI Threats",-0.0625,negative,negative,0.9451
-AAPL,2026-12-03,05:30AM,"Bitcoin Plunges 10% as NSA, Big Tech Urge Quantum-Proof Encryption",0.0,neutral,negative,0.7476
-AAPL,2026-12-03,05:30AM,Your Stock Portfolio Created a Windfall. How to Protect It for Your Heirs.,0.0,neutral,neutral,0.9201
-AAPL,2026-12-03,05:25AM,"The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",-0.5,negative,negative,0.8836
-AAPL,2026-12-03,04:37AM,Elon Musk Jokes Bitcoin Is Safe For Now as NSAs Post-Quantum Guidelines Trigger Industry Unease,0.5,positive,positive,0.8623
-AAPL,2026-12-03,03:32AM,"Tech Majors Commit To New Encryption Standard After Govt Push  Musk Calls It Very Important, Cloudflare CEO Says Do Not Ignore",0.21878787878787878,positive,neutral,0.7851
-AAPL,2026-12-03,03:20AM,"Anthropic, Apple Join Call For Encryption Overhaul on AI Threat",0.0,neutral,neutral,0.8296
-AAPL,2026-12-03,01:54AM,BB Stock Eyes Best Year Since 2003: Traders See A BlackBerry Payday In Trumps Push To Guard US Secrets,1.0,positive,positive,0.8892
-AAPL,2026-12-03,12:56AM,"Apple plans OLED iPad Air expansion for 2027, but demand outlook is more cautious",0.5,positive,neutral,0.5948
-AAPL,2026-12-02,11:10PM,Apple reportedly faces repair-parts shortages for iPhone Duo amid display complaints,0.0,neutral,negative,0.9708
-AAPL,2026-12-02,03:30PM,What if a data center wasn't ugly? Go inside the Silicon Valley data center hiding in plain sight.,-0.2785714285714285,negative,neutral,0.7757
-AAPL,2026-12-02,03:21PM,"Finding Value: Investing Lessons from Warren Buffett, According to CIOs",0.0,neutral,neutral,0.8669
-AAPL,2026-12-02,11:59AM,Wall Street Is Betting Big on 2027. What Would Warren Buffett Do?,0.0,neutral,neutral,0.9111
+TSLA,2026-12-11,06:30PM,Can Elon Musk Still Earn His $1 Trillion Tesla Payday? Here's What Prediction Markets Say,0.0,neutral,neutral,0.9293
+TSLA,2026-12-11,04:56PM,"Nvidia as a Board Issue: Vinson & Elkins Partner Zach Swartz, Live at Nasdaq",0.13636363636363635,positive,neutral,0.9395
+TSLA,2026-12-11,04:31PM,"Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",0.0,neutral,negative,0.9059
+TSLA,2026-12-11,03:54PM,A Look at Stock Concentration,0.0,neutral,neutral,0.9278
+TSLA,2026-12-11,03:29PM,How the Fed just crushed the stock market,-0.1,negative,neutral,0.6094
+TSLA,2026-12-11,12:52PM,Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps,0.0,neutral,negative,0.9525
+TSLA,2026-12-11,12:48PM,"Tesla, Matthews International End Dispute Over Dry Battery Electrode Technology  MATW Stock Jumps 20%",-0.033333333333333326,neutral,positive,0.7935
+TSLA,2026-12-11,12:17PM,"Tesla buys 1,345 acres in Fort Bend County for proposed solar factory",0.0,neutral,neutral,0.8745
+TSLA,2026-12-11,11:07AM,Big Tech ETF drops as Nvidia shares slump,0.0,neutral,negative,0.938
+TSLA,2026-12-11,09:51AM,Arizona Officials Approve SpaceX Data Center. Will It Consume Tesla's Megapack Output?,-0.1,negative,neutral,0.9041
+TSLA,2026-12-11,09:00AM,"Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",0.0,neutral,positive,0.7683
+TSLA,2026-12-11,08:08AM,Tesla Stock Could End Its Losing Streak With an Assist From Battery Storage,0.0,neutral,positive,0.793
+TSLA,2026-12-11,07:39AM,CoreWeave and Nebius Stocks Drop. Blame Musk-and This Little-Known British Neocloud.,0.0,neutral,negative,0.8741
+TSLA,2026-12-11,07:25AM,Elon Musk says America's debt crisis is 'already here.' The numbers are ugly.,-0.7,negative,negative,0.9597
+TSLA,2026-12-11,07:14AM,SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers,0.0,neutral,positive,0.5163
+TSLA,2026-12-11,06:59AM,SpaceX Clears Key Hurdle Toward $50 Billion Arizona Data Center,-0.05,neutral,positive,0.9116
+TSLA,2026-12-11,02:42AM,Morgan Stanley Says SpaceX May Need $1T Lead For Tesla Merger Talks  Gary Black Sees No Chance Musk Gives Up Shares,-0.16666666666666666,negative,neutral,0.795
 TSLA,2026-12-09,04:08PM,Rivians D2 Robotaxi Tackles Forgotten Phones  A Pain Point Uber CEO Dara Khosrowshahi Raised On Tesla Robotaxi Plans,0.0,neutral,neutral,0.7014
 TSLA,2026-12-09,03:11PM,"How Tesla and SpaceX came close to merging, and then didn't: a timeline",0.0,neutral,neutral,0.9233
 TSLA,2026-12-09,01:32PM,The 'Magnificent Seven' are not being punished equally by investors. Here's the latest.,0.5,positive,neutral,0.8971
 TSLA,2026-12-09,12:59PM,Tesla looks to build AI lab inside Austins historic Seaholm Power Plant,0.0,neutral,neutral,0.8223
 TSLA,2026-12-09,12:37PM,"Germany Sees Good Chance Of EU Greenlight On Tesla Assisted Driving In Few Days, Ahead Of Musks Timeline Before Q1 2027",0.24999999999999997,positive,positive,0.8975
 TSLA,2026-12-09,11:00AM,See How Musk Could Hit His $1 Trillion Tesla Pay Target,0.0,neutral,neutral,0.8836
+TSLA,2026-12-09,10:41AM,"No Merger, No Problem: SpaceX Will Work With Tesla Even At 'Arm's Length,' CFO Says",0.0,neutral,positive,0.5716
 TSLA,2026-12-09,10:39AM,Rivian takes aim at Tesla FSD with new 'Point-to-Point' self-driving,0.13636363636363635,positive,neutral,0.8346
-TSLA,2026-12-09,09:46AM,"No Merger, No Problem: SpaceX Will Work With Tesla Even At 'Arm's Length,' CFO Says",0.0,neutral,positive,0.5716
+TSLA,2026-12-09,09:41AM,"Without A SpaceX Merger, Tesla Faces Pressure From 'Immense Future Cash Burn'",0.0,neutral,negative,0.9585
 TSLA,2026-12-09,09:00AM,Rivians answer to Tesla FSD will unlock another $250M investment from Uber,0.0,neutral,positive,0.6478
 TSLA,2026-12-09,08:01AM,Tesla Stock's SpaceX Premium Is Fading Fast,0.2,positive,negative,0.8355
-TSLA,2026-12-09,07:16AM,"Without A SpaceX Merger, Tesla Faces Pressure From 'Immense Future Cash Burn'",0.0,neutral,negative,0.9585
 TSLA,2026-12-09,07:01AM,"Sell SpaceX Stock, Says Analyst, as Shares are Headed to $100",0.0,neutral,neutral,0.8316
 TSLA,2026-12-09,06:03AM,"President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",0.03333333333333333,neutral,positive,0.6298
 TSLA,2026-12-09,04:01AM,TSLA Stock Slips Overnight: Retail Debates A SpaceX Selloff As The Lockup On Teslas Stake Ends This Month,0.0,neutral,negative,0.9669
@@ -121,6 +138,7 @@ TSLA,2026-12-08,06:54PM,Elon Musks Tesla-SpaceX mega-merger was never going to a
 TSLA,2026-12-08,06:15PM,"Tesla's stock could fall another 26% now that a SpaceX merger is off the table, analyst says",0.0,neutral,negative,0.9682
 TSLA,2026-12-08,05:11PM,"Tesla-SpaceX Merger Fallout An Arithmetic Problem, Sequoias Maguire Says",0.0,neutral,negative,0.917
 TSLA,2026-12-08,04:33PM,US stocks advance ahead of Fed decision,0.0,neutral,positive,0.5958
+TSLA,2026-12-08,04:16PM,"Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.",0.0,neutral,neutral,0.8224
 TSLA,2026-12-08,03:53PM,"The Tesla-SpaceX Merger Is Delayed, Not Dead. What It Means for Both Stocks.",0.1,positive,neutral,0.9282
 TSLA,2026-12-08,03:15PM,"Tesla-SpaceX merger collapse catches investors off guard, UBS says",0.0,neutral,negative,0.8499
 TSLA,2026-12-08,02:58PM,Why Tesla was so hard to value in the SpaceX merger talks,-0.2916666666666667,negative,neutral,0.8527
@@ -130,14 +148,13 @@ TSLA,2026-12-08,12:35PM,"TSLA Stock Loses $168B After SpaceX Merger Talks Collap
 TSLA,2026-12-08,11:15AM,Tesla Merger Breakdown Positive for SpaceX Shares: Deutsche Bank,0.22727272727272727,positive,positive,0.7853
 TSLA,2026-12-08,11:04AM,Wall Street Heads for an Average Year as AI Fears Spook Investors,-0.15,negative,negative,0.9265
 TSLA,2026-12-08,10:32AM,Oracle Stock Is a New AI Battleground. Shares Could Hit $400-or $100.,0.13636363636363635,positive,neutral,0.8643
-TSLA,2026-12-08,10:22AM,"Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.",0.0,neutral,neutral,0.8224
 TSLA,2026-12-08,10:17AM,Tesla Wipes Over $200 Billion in Market Cap After SpaceX Talks Break Down,-0.15555555555555559,negative,negative,0.9471
 TSLA,2026-12-08,09:51AM,BNP Paribas cuts Tesla to Underperform after SpaceX merger talks end,0.0,neutral,negative,0.9374
 TSLA,2026-12-08,09:43AM,Tesla's record $168 billion wipeout erases its entire SpaceX merger run,0.0,neutral,negative,0.8776
+TSLA,2026-12-08,09:35AM,Tesla China Retail Sales Rebound 519% In November; Shares Continue To Tumble,0.0,neutral,positive,0.9347
 TSLA,2026-12-08,09:32AM,Tesla's Megapacks Are Nearly Sold Out for 2027  and AI Data Center Battery Demand Is Set to More Than Double,0.125,positive,positive,0.7502
 TSLA,2026-12-08,09:18AM,Tesla Shares Fall 1.48% as BNP Paribas Downgrades Stock Following End of SpaceX Merger Talks,0.0,neutral,negative,0.9645
 TSLA,2026-12-08,08:20AM,5 Things Investors Need to Know About Tuesdays Markets,0.0,neutral,neutral,0.9374
-TSLA,2026-12-08,08:17AM,Tesla China Retail Sales Rebound 519% In November; Shares Continue To Tumble,0.0,neutral,positive,0.9347
 TSLA,2026-12-08,08:12AM,Stock Market Today: Tech Futures Rebound Ahead Of Fed Meet; Tesla Extends Losses (Live Coverage),0.13636363636363635,positive,positive,0.5207
 TSLA,2026-12-08,08:00AM,Elon Musk's Tesla-SpaceX merger is dead. A resurrection isn't off the table.,-0.2,negative,neutral,0.7104
 TSLA,2026-12-08,07:44AM,"Premarket movers: Nvidia rebounds, Cogent plunges on FDA safety requirements",0.0,neutral,negative,0.9255
@@ -174,6 +191,7 @@ TSLA,2026-12-07,04:26PM,How major US stock indexes fared Monday 12/7/2026,0.0625
 TSLA,2026-12-07,04:05PM,"Stock market today: Dow, S&P 500, Nasdaq fall as Nvidia leads chip stocks lower, Tesla stock sinks",-0.1,negative,negative,0.9596
 TSLA,2026-12-07,04:02PM,"Stocks Drop Again on Monday, Dragged by Tesla's Failure to Merge With SpaceX and Nvidia's Continued Woes",-0.3166666666666667,negative,negative,0.9706
 TSLA,2026-12-07,04:01PM,Nvidia Ignites Broad Market Selloff. The Big Tests Are Ahead.,0.03125,neutral,neutral,0.8859
+TSLA,2026-12-07,04:01PM,"Tesla, SpaceX Call Off Negotiations For Elon Musk's Megamerger",0.0,neutral,negative,0.8622
 TSLA,2026-12-07,03:21PM,Musk misfire? Tesla-SpaceX merger called off as CEO's dream of unified holding company hits reality,-0.2,negative,neutral,0.7445
 TSLA,2026-12-07,02:40PM,Wall Street Faces a New Class of Risks. It Isn't Helping Stocks Find Their Way.,0.13636363636363635,positive,negative,0.8827
 TSLA,2026-12-07,02:31PM,Nvidia and Tesla Pain Is the Rest of Mag 7's Gain,0.0,neutral,neutral,0.9441
@@ -181,24 +199,15 @@ TSLA,2026-12-07,02:25PM,This Tesla Spread Trade Pays Off If EV Stock Keeps Slidi
 TSLA,2026-12-07,02:18PM,Tesla and SpaceX Call Off Merger Talks but an Expert Believes Musk's Mega Deal Could Still Happen,0.0,neutral,neutral,0.447
 TSLA,2026-12-07,02:13PM,Volatility is edging higher as some Big Tech stocks gain despite broader equities retreat,0.125,positive,positive,0.8883
 TSLA,2026-12-07,02:04PM,How Prediction Markets Could Transform the Way Investors Trade Stocks,0.0,neutral,neutral,0.8998
-TSLA,2026-12-07,01:51PM,"Gene Munster Believes A Deal Can Still Happen After TSLA-SPCX Merger Talks Collapse, But GLJ Says The Bid That Carried This Stock Is Gone",0.0,neutral,neutral,0.8546
-TSLA,2026-12-07,01:16PM,Tesla Stock Crashes as SpaceX Merger Talks EndWhat Happens to Their $1.4 Billion in Bitcoin?,0.0,neutral,negative,0.9097
-TSLA,2026-12-07,01:13PM,"Without Tesla, SpaceX Is on Its Own Dime",0.6,positive,neutral,0.8792
-TSLA,2026-12-07,12:58PM,"Tesla, GM Supplier LG Energy Hits Reset After Cyberattack Halts Production",0.0,neutral,negative,0.9432
-TSLA,2026-12-07,12:06PM,Elon Musks Tesla and SpaceX End Merger Talks as the Two Companies Fail to Agree on Key Terms,-0.25,negative,negative,0.9517
-TSLA,2026-12-07,12:01PM,"Tesla-SpaceX Merger Talks Could Restart in 6 Months, Former Tesla President Says",0.0,neutral,neutral,0.9128
-TSLA,2026-12-07,11:48AM,"Dow, Nasdaq Down Triple Digits as Tech Turbulence Continues",-0.15555555555555559,negative,negative,0.9648
-TSLA,2026-12-07,11:47AM,AI worries pull down stocks again ahead of Fed meeting,-0.15555555555555559,negative,negative,0.8881
-TSLA,2026-12-07,11:43AM,Don't count out the SpaceX-Tesla merger,0.0,neutral,neutral,0.9237
-TSLA,2026-12-07,11:40AM,Musk Reassures Bitcoin Holders as Tesla and SpaceX End Merger Talks,0.0,neutral,positive,0.8883
-TSLA,2026-12-07,11:26AM,Even Elon Musk Can't Beat the Market: Inside the Collapsed Tesla-SpaceX Merger,0.0,neutral,neutral,0.9136
-TSLA,2026-12-07,11:02AM,Tesla drops 10% as SpaceX merger talks collapse: Winners and losers,-0.2,negative,negative,0.9525
-TSLA,2026-12-07,10:51AM,"Tesla and SpaceX end merger talks, and the year of deals that led there",0.0,neutral,neutral,0.7273
-TSLA,2026-12-07,10:51AM,Tesla and SpaceX end merger talks after failing to agree on valuation,0.0,neutral,negative,0.9375
-TSLA,2026-12-07,10:48AM,Tesla Stock Plunges After SpaceX Merger Talks Collapse,0.0,neutral,negative,0.9575
-TSLA,2026-12-07,10:36AM,Tesla and SpaceX call off talks for historys biggest corporate merger,0.0,neutral,negative,0.8848
-TSLA,2026-12-07,10:21AM,"7 mergers that collapsed before Tesla and SpaceX, from Yahoo to Nvidia-Arm",0.0,neutral,neutral,0.9103
-TSLA,2026-12-07,10:19AM,"Stock market today: Nasdaq and S&P 500 slide, Dow wavers as chip stocks fall, bitcoin stabilizes",0.0,neutral,negative,0.9613
+GOOGL,2026-12-11,02:15PM,"Dow falls 1,464 points on losses for shares of Caterpillar, NVIDIA Corp.",0.0,neutral,negative,0.9544
+GOOGL,2026-12-11,01:01PM,Chainlink Launches AI-Backed Service to Settle Prediction Markets Faster,0.0,neutral,neutral,0.8934
+GOOGL,2026-12-11,12:50PM,"Caterpillar, NVIDIA Corp. share losses contribute to Dow's 1,332-point fall",0.0,neutral,negative,0.9682
+GOOGL,2026-12-11,11:07AM,Big Tech ETF drops as Nvidia shares slump,0.0,neutral,negative,0.938
+GOOGL,2026-12-11,10:44AM,IBM Finally Puts a Price Tag on Its Quantum Computing Opportunity. It's $30 Billion.,0.0,neutral,neutral,0.5989
+GOOGL,2026-12-11,10:19AM,Google Finally Lands a Quantum Computing Deal. Don't Expect a Payoff Soon.,0.0,neutral,positive,0.6217
+GOOGL,2026-12-11,09:57AM,"Fund Favorite Aramark Joins Nvidia, Amazon On Fortune AIQ 75",0.5,positive,neutral,0.8386
+GOOGL,2026-12-09,10:47PM,"Estimating Apple Services Revenue Mix, Apple Services Gross Margin Breakdown, Services Revenue Growth Mix",0.0,neutral,neutral,0.9171
+GOOGL,2026-12-09,05:47PM,"Strong Fundamentals, Shaky Sentiment: Navigating the Market-Earnings Divide",0.04999999999999999,neutral,negative,0.8618
 GOOGL,2026-12-09,03:39PM,"Salesforce, Microsoft share losses contribute to Dow's 367-point fall",0.0,neutral,negative,0.9655
 GOOGL,2026-12-09,03:01PM,"How Google's Nano Banana went from a codename to Nano Banana 3, in a timeline",0.0,neutral,neutral,0.9402
 GOOGL,2026-12-09,02:18PM,"Dow drops 511 points on losses for shares of Microsoft, Salesforce",0.0,neutral,negative,0.9537
@@ -290,12 +299,3 @@ GOOGL,2026-11-25,03:00AM,Bull of the Day: Quanta Services (PWR),0.0,neutral,neut
 GOOGL,2026-11-25,03:00AM,Bear of the Day: Zillow Group (ZG),0.0,neutral,neutral,0.8809
 GOOGL,2026-11-25,12:09AM,How Apple Can Respond to Changing Search Behavior,0.0,neutral,neutral,0.8895
 GOOGL,2026-11-24,10:00AM,Have robotaxis hit a tipping point? Wall Street and experts are split.,0.0,neutral,negative,0.7018
-GOOGL,2026-11-24,09:42AM,Ethereum Foundation Doubles Security Team And Calls A.I. Urgent Risk,0.0,neutral,neutral,0.802
-GOOGL,2026-11-24,09:30AM,Taking On Tesla Again: Lucid and Its Partners Begin Driverless Robo-Taxi Tests.,0.0,neutral,neutral,0.898
-GOOGL,2026-11-23,04:19PM,AI Just Got a $44 Billion Security Patch,0.0,neutral,neutral,0.7943
-GOOGL,2026-11-23,12:01PM,Isomorphic Labs raises $5bn to advance drug pipeline,0.0,neutral,positive,0.8382
-GOOGL,2026-11-23,10:46AM,"Alphabet, ServiceNow, Visa and Accenture are buying security to defend their core",0.0,neutral,neutral,0.7252
-GOOGL,2026-11-23,10:21AM,"Nvidia leaps back into second place, as market cap gets a near $1 trillion boost",0.03333333333333333,neutral,positive,0.9222
-GOOGL,2026-11-23,07:30AM,Waymo filed 2 safety recalls as California bars its robotaxis from freeways,0.0,neutral,negative,0.9515
-GOOGL,2026-11-23,06:41AM,Nvidia Stock Surges as Trump Urges Board to Rehire Huang. Is the Selling Finally Over?,0.0,neutral,neutral,0.5972
-GOOGL,2026-11-23,03:00AM,"Kaplan Fox Urges Investors of Alphabet Inc. (GOOGL) (GOOG) to Seek a Leadership Role Before December 1, 2026",0.0,neutral,neutral,0.9085
