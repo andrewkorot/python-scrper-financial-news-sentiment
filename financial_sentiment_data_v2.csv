@@ -99,6 +99,10 @@ AAPL,2026-12-03,11:52AM,Bitcoin dips to lowest level in two years after encrypti
 AAPL,2026-12-03,11:40AM,Why Big Tech's encryption warning sent bitcoin down over 10%,-0.07777777777777779,negative,negative,0.887
 AAPL,2026-12-03,11:15AM,Meta considers smartphone-like device as Muse AI reshapes hardware strategy,0.0,neutral,neutral,0.8796
 AAPL,2026-12-03,11:02AM,"Apple tops the market-value ranking as Nvidia slips, after both reached $5 trillion",0.0,neutral,negative,0.8749
+TSLA,2026-12-13,12:50PM,"Jesus, Taylor Swift Have a Message for Tesla, SpaceX Investors",0.0,neutral,neutral,0.8708
+TSLA,2026-12-13,07:00AM,Forget the SpaceX deal. Tesla's real jackpot could be robotaxis and humanoid robots.,0.2,positive,neutral,0.9296
+TSLA,2026-12-13,04:30AM,"5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled",0.25,positive,negative,0.4573
+TSLA,2026-12-13,12:51AM,TSLA Stock Has Tumbled Over 22% This Year  Gary Black Sees It Falling Further: Here's Why,-0.08333333333333333,negative,negative,0.9313
 TSLA,2026-12-12,11:13AM,"Week in review: Fed hikes rates, Tesla-SpaceX talks collapse, shutdown averted",0.0,neutral,negative,0.8686
 TSLA,2026-12-12,07:30AM,"Jensen Huang Faces Congress, Elon Musk Mocks SPCX-TSLA Merger Collapse, Sundar Pichai Bets On Quantum: Mag 7 Voices This Week",0.0,neutral,neutral,0.8491
 TSLA,2026-12-12,05:30AM,"After SpaceX-Tesla Merger Talks Fail, Musk's Biggest Fans Are Feeling Betrayed",-0.5,negative,negative,0.7651
@@ -195,10 +199,7 @@ TSLA,2026-12-08,04:42AM,Tech Stocks Rebound After Nvidia-Fueled Selloff,0.0,neut
 TSLA,2026-12-08,04:38AM,Stocks bounce as tech selloff eases ahead of key central bank decisions,0.0,neutral,negative,0.5668
 TSLA,2026-12-08,04:37AM,AI Stocks Rebound After Bad Start to the Week. Watch This Space.,-0.6999999999999998,negative,neutral,0.5507
 TSLA,2026-12-08,03:38AM,"Stock Market Today: Dow, S&P 500 and Nasdaq set to climb after tech selloff as Fed meeting kicks off: live updates",0.13636363636363635,positive,neutral,0.6253
-TSLA,2026-12-08,03:06AM,Nasdaq set to see green following two-day drop in tech stocks,-0.1,negative,negative,0.9302
-TSLA,2026-12-07,11:36PM,TSLA Stock Turns Green Overnight: Teslas Price Tag Reportedly Stalled SpaceX Merger  ARK Sees Talks Resuming After Earnings,-0.2,negative,negative,0.9005
-TSLA,2026-12-07,11:00PM,Why the Tesla-SpaceX Merger Failed and What Comes Next for Both,-0.25,negative,neutral,0.9129
-TSLA,2026-12-07,10:59PM,"Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus",0.0,neutral,negative,0.7661
+GOOGL,2026-12-12,10:04PM,5 urgent governance challenges AI must answer,0.0,neutral,neutral,0.8759
 GOOGL,2026-12-11,04:38PM,"The AI Race Needs Cash, and Berkshire Has $350 Billion. Will Greg Abel Make a Move?",0.0,neutral,neutral,0.908
 GOOGL,2026-12-11,04:01PM,"Fund Favorite Aramark Joins Nvidia, Amazon On Fortune AIQ 75",0.5,positive,neutral,0.8386
 GOOGL,2026-12-11,03:57PM,"Dow falls 136 points on losses for shares of Chevron, Travelers",0.0,neutral,negative,0.95
@@ -298,4 +299,3 @@ GOOGL,2026-11-30,07:23AM,"Morgan Stanley sees go time for U.S. stocks, adds thes
 GOOGL,2026-11-29,10:54PM,"Samsung foundry could land Amazon, Google server CPU orders",0.0,neutral,neutral,0.8774
 GOOGL,2026-11-27,01:41PM,"Top Stock Reports for Alphabet, Meta & Bank of America",0.5,positive,neutral,0.9416
 GOOGL,2026-11-27,08:55AM,All sectors are set to post weekly gains - and the best performer isn't tech,1.0,positive,positive,0.8625
-GOOGL,2026-11-27,06:01AM,The Anatomy of an AI Rally: Anthropic Stock Quickly Finds Its Place,0.3333333333333333,positive,neutral,0.7357
