@@ -1,25 +1,52 @@
 ticker,date,time,headline,sentiment_score,sentiment_label,finbert_label,finbert_confidence
-AAPL,2026-12-16,04:16PM,How major US stock indexes fared Tuesday 12/15/2026,0.0625,positive,neutral,0.5251
-AAPL,2026-12-16,03:00PM,Apple starts shipping first U.S.-made Mac minis from Houston,0.25,positive,neutral,0.7375
-AAPL,2026-12-16,02:08PM,Meta's Faustian Bargain Is Getting Expensive,-0.5,negative,neutral,0.7262
-AAPL,2026-12-16,01:55PM,OpenAI's Skydive Wants You to Control Your Computer with Your Voice,0.2,positive,neutral,0.9473
-AAPL,2026-12-16,11:13AM,"Coinbase Launches U.S. Stock Perps, Taking On Traditional Exchange Operators",0.0,neutral,neutral,0.872
-AAPL,2026-12-16,08:24AM,Apple Begins Shipping Mac Mini Computers Assembled at Houston Manufacturing Facility,0.0,neutral,neutral,0.896
-AAPL,2026-12-16,08:05AM,Apple Plans Over $60B In Texas Investments Through 2028 As Houston Manufacturing Expands,0.0,neutral,neutral,0.6624
-AAPL,2026-12-16,07:00AM,Apple is delaying two AI features for the Apple Watch that would listen in on conversations,0.0,neutral,negative,0.5358
-AAPL,2026-12-16,07:00AM,Apple begins Mac mini final assembly in Houston,0.0,neutral,neutral,0.9421
-AAPL,2026-12-16,06:06AM,Australia says Big Tech failing to tackle AI-generated child sexual abuse material,0.25,positive,negative,0.9484
-AAPL,2026-12-16,02:50AM,Apple delays Apple Watch AI features over privacy and performance concerns,0.0,neutral,negative,0.9352
-AAPL,2026-12-16,01:45AM,"Warren Buffetts Wife Could Own Nearly 11 Times More Of NVDA, AAPL And MSFT Than Berkshire Through One Index Fund",0.39999999999999997,positive,neutral,0.9113
+AAPL,2026-12-16,01:25PM,Remembering the Oracle of Omaha Through the Four Stocks at the Top of the Portfolio He Built,0.5,positive,neutral,0.8826
+AAPL,2026-12-16,01:06PM,Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings,0.16,positive,positive,0.7694
+AAPL,2026-12-16,12:46PM,"US stocks inch higher with tech, longer-dated US Treasury yields up",0.25,positive,positive,0.7491
+AAPL,2026-12-16,12:26PM,3 reasons Apple's $8.5 billion Micron deal is great news for Apple stock,0.8,positive,positive,0.9255
+AAPL,2026-12-16,12:26PM,"TSMC plans $22.6B Texas chip plant, bringing more than 2,000 jobs",0.5,positive,positive,0.8406
+AAPL,2026-12-16,12:22PM,"Wall St inches up in choppy trade as AI rebound wobbles, Fed hike bets linger",-0.2,negative,negative,0.7647
+AAPL,2026-12-16,11:49AM,Coinbases $11B Tokenized Stock Bet Lands Its Biggest Test Yet: BlackRock ETFs,0.0,neutral,positive,0.5178
+AAPL,2026-12-16,11:25AM,Micron Stock Jumps On $8.5 Billion Apple Supply Deal,0.0,neutral,positive,0.482
+AAPL,2026-12-16,10:55AM,"Nvidia's stock rallies, but the company's challenges are mounting",0.0,neutral,negative,0.6279
+AAPL,2026-12-16,10:53AM,Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering,0.0,neutral,neutral,0.8928
+AAPL,2026-12-16,10:45AM,Micron and Apple Expand Memory Partnership With $8.5 Billion in Financial Commitments and Virginia Manufacturing Investment,0.0,neutral,positive,0.9338
+AAPL,2026-12-16,10:37AM,"MU Stock Soars on New Apple Deal, but Options Price 8% Micron Earnings Swing",0.13636363636363635,positive,positive,0.4792
+AAPL,2026-12-16,10:14AM,Apple Announced a Memory Deal With Micron. The Chipmaker's Stock is Soaring.,0.0,neutral,positive,0.7412
+AAPL,2026-12-16,10:13AM,Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble,-0.05,neutral,negative,0.7166
+AAPL,2026-12-16,09:56AM,Micron shares climb as Apple signs on for U.S.-made modem memory,0.0,neutral,positive,0.7004
+AAPL,2026-12-16,09:55AM,"Micron, Apple Strike $8.5B US-Made Memory Deal, With Production Set For 2028  MU Stock Surges",0.0,neutral,positive,0.6096
+AAPL,2026-12-16,09:46AM,Micron Stock Price Surges on Reports of $8.5 Billion Memory Deal With Apple,0.0,neutral,negative,0.7904
+AAPL,2026-12-16,09:43AM,Micron's stock zooms higher as the company reveals an $8.5 billion chip deal with Apple,0.25,positive,positive,0.8528
+AAPL,2026-12-16,09:39AM,"Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day",0.0,neutral,neutral,0.6587
+AAPL,2026-12-16,09:35AM,Micron Stock Rallies on $8.5 Billion Apple Deal. Memory Chips Aren't Just for AI.,0.0,neutral,neutral,0.8746
+AAPL,2026-12-16,09:15AM,Micron and Apple expand partnership with American-made memory,0.0,neutral,positive,0.9306
+AAPL,2026-12-16,08:31AM,Exclusive: SoftBank-backed Provable adds private trading of tokenized U.S. stocks,0.0,neutral,neutral,0.9286
+AAPL,2026-12-16,08:04AM,"Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",0.13636363636363635,positive,neutral,0.6686
+AAPL,2026-12-16,08:01AM,From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup,-0.8,negative,neutral,0.9108
+AAPL,2026-12-16,06:45AM,"US Traders Can Now Bet on Apple, Nvidia and 55 More Stocks and ETFs Through Coinbase Perps",0.5,positive,neutral,0.8099
+AAPL,2026-12-16,06:00AM,OpenAI's Skydive kicks off a new era of self-driving computers,0.13636363636363635,positive,neutral,0.6525
+AAPL,2026-12-16,02:00AM,"Nvidia Stock Must Double, and Retail Investors Expect a Long Wait",-0.025,neutral,negative,0.6863
+AAPL,2026-12-15,04:16PM,How major US stock indexes fared Tuesday 12/15/2026,0.0625,positive,neutral,0.5251
+AAPL,2026-12-15,03:00PM,Apple starts shipping first U.S.-made Mac minis from Houston,0.25,positive,neutral,0.7375
+AAPL,2026-12-15,02:08PM,Meta's Faustian Bargain Is Getting Expensive,-0.5,negative,neutral,0.7262
+AAPL,2026-12-15,01:55PM,OpenAI's Skydive Wants You to Control Your Computer with Your Voice,0.2,positive,neutral,0.9473
+AAPL,2026-12-15,11:13AM,"Coinbase Launches U.S. Stock Perps, Taking On Traditional Exchange Operators",0.0,neutral,neutral,0.872
+AAPL,2026-12-15,08:24AM,Apple Begins Shipping Mac Mini Computers Assembled at Houston Manufacturing Facility,0.0,neutral,neutral,0.896
+AAPL,2026-12-15,08:05AM,Apple Plans Over $60B In Texas Investments Through 2028 As Houston Manufacturing Expands,0.0,neutral,neutral,0.6624
+AAPL,2026-12-15,07:00AM,Apple is delaying two AI features for the Apple Watch that would listen in on conversations,0.0,neutral,negative,0.5358
+AAPL,2026-12-15,07:00AM,Apple begins Mac mini final assembly in Houston,0.0,neutral,neutral,0.9421
+AAPL,2026-12-15,06:06AM,Australia says Big Tech failing to tackle AI-generated child sexual abuse material,0.25,positive,negative,0.9484
+AAPL,2026-12-15,02:50AM,Apple delays Apple Watch AI features over privacy and performance concerns,0.0,neutral,negative,0.9352
+AAPL,2026-12-15,01:45AM,"Warren Buffetts Wife Could Own Nearly 11 Times More Of NVDA, AAPL And MSFT Than Berkshire Through One Index Fund",0.39999999999999997,positive,neutral,0.9113
 AAPL,2026-12-14,05:44PM,Michael Burry Says US Firms Very Much In Bed With China But Pay No Valuation Penalty; Shorts CRBG On AI Data Center Exposure,0.08,positive,neutral,0.7949
 AAPL,2026-12-14,01:56PM,Apple Delays Controversial Watch AI Listening Features Indefinitely,0.55,positive,negative,0.7997
-AAPL,2026-12-14,01:48PM,Apple Signs Deal With German Offshore Wind Power Firm Windkraft,-0.1,negative,positive,0.8973
+AAPL,2026-12-14,01:48PM,Apple Signs Deal With German Offshore Wind Power Firm Windkraft,-0.1,negative,positive,0.8974
 AAPL,2026-12-14,01:25PM,Nvidia Is Vulnerable. The Case for Another 25% Downside.,-0.5,negative,negative,0.8521
 AAPL,2026-12-14,12:58PM,Big Tech stocks weigh on S&P 500 as Meta shares see large slump,0.10714285714285714,positive,negative,0.7929
 AAPL,2026-12-14,12:17PM,"Apple CEO John Ternus calls AI 'profoundly important,' but won't ship 'technology for technology's sake'",0.4,positive,neutral,0.7971
 AAPL,2026-12-14,12:14PM,Wall Street Lays Out Case For Late December Rebound. Don't Buy it.,-0.3,negative,neutral,0.7677
 AAPL,2026-12-14,10:28AM,"Can I still get money from Apple class action? How, when to claim",0.1,positive,neutral,0.9205
-AAPL,2026-12-14,09:20AM,Apple eyes biggest-ever iPhone rollout in ambitious 2027 product cycle,0.25,positive,neutral,0.7252
+AAPL,2026-12-14,09:20AM,Apple eyes biggest-ever iPhone rollout in ambitious 2027 product cycle,0.25,positive,neutral,0.7251
 AAPL,2026-12-14,08:16AM,"Apple Stock Could Outperform Again In 2027 Despite Smartphone Market Pressure, Citi Says  Raises AAPL Price Target",0.0,neutral,positive,0.9498
 AAPL,2026-12-14,08:00AM,"Citi lifts Apple stock target, says it is ""poised to outperform again""",0.0,neutral,positive,0.9014
 AAPL,2026-12-14,07:33AM,Why an Autonomous Siri Could Help Apple Outrun a Smartphone Downturn,0.4,positive,neutral,0.828
@@ -55,7 +82,7 @@ AAPL,2026-12-10,02:17AM,"TSMC November Sales Jumps 64%, But Stock Keeps Sliding"
 AAPL,2026-12-09,10:47PM,"Estimating Apple Services Revenue Mix, Apple Services Gross Margin Breakdown, Services Revenue Growth Mix",0.0,neutral,neutral,0.9171
 AAPL,2026-12-09,01:32PM,The 'Magnificent Seven' are not being punished equally by investors. Here's the latest.,0.5,positive,neutral,0.8971
 AAPL,2026-12-09,12:01PM,Apple's iPhone $250M settlement claim deadline is coming up,0.0,neutral,neutral,0.4915
-AAPL,2026-12-09,10:15AM,"Apple Could Be Synopsys' Unnamed AI Customer, Says Citi: 'IP Issues Weighing On SNPS Are Behind Us'",-0.4,negative,negative,0.7102
+AAPL,2026-12-09,10:15AM,"Apple Could Be Synopsys' Unnamed AI Customer, Says Citi: 'IP Issues Weighing On SNPS Are Behind Us'",-0.4,negative,negative,0.7101
 AAPL,2026-12-09,09:59AM,Cboe and Ondo Finance to Explore Expanding Global Access to Tokenized Stocks and ETFs,0.0,neutral,positive,0.7631
 AAPL,2026-12-09,09:36AM,Coinbase Tokenized Stocks Hit $10 Billion In Trading Volumes,0.0,neutral,positive,0.8393
 AAPL,2026-12-09,08:14AM,Apple is fighting E.U.'s $2 billion Spotify antitrust fine in court,0.4166666666666667,positive,negative,0.8877
@@ -72,55 +99,40 @@ AAPL,2026-12-08,04:49PM,How major US stock indexes fared Tuesday 12/8/2026,0.062
 AAPL,2026-12-08,04:33PM,US stocks advance ahead of Fed decision,0.0,neutral,positive,0.5958
 AAPL,2026-12-08,03:03PM,Mexico Citys Antara Sets an Elevated Experience,0.0,neutral,neutral,0.5052
 AAPL,2026-12-08,03:00PM,The next big trade may have nothing to do with AI,0.0,neutral,neutral,0.9005
-AAPL,2026-12-08,11:11AM,Top Investing Lessons Learned from Warren Buffett,0.5,positive,neutral,0.8874
-AAPL,2026-12-08,11:01AM,"Web outage at major 401(k) provider nears a week, with no firm recovery date",0.08125,positive,negative,0.9615
-AAPL,2026-12-08,10:32AM,Oracle Stock Is a New AI Battleground. Shares Could Hit $400-or $100.,0.13636363636363635,positive,neutral,0.8643
-AAPL,2026-12-08,07:43AM,Nvidia and the Stock Market Are in Dangerous Limbo,-0.6,negative,negative,0.8958
-AAPL,2026-12-08,07:36AM,Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead,-0.2,negative,negative,0.7484
-AAPL,2026-12-08,07:29AM,Micron Looks 'Eerily' Like Apple Before Its Stock Buybacks,0.0,neutral,neutral,0.839
-AAPL,2026-12-08,07:26AM,"Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade",0.0,neutral,neutral,0.7373
-AAPL,2026-12-08,07:25AM,Tesla shed $168 billion in market value as SpaceX talks ended. Value stocks are on pace to beat growth by a record margin.,0.0,neutral,negative,0.6988
-AAPL,2026-12-08,07:23AM,"Apple's Foldable iPhone Could Help Lift Market Penetration In 2027, Says TrendForce",0.0,neutral,positive,0.9465
-AAPL,2026-12-08,04:16AM,Factbox-Major European regulatory probes into Big Tech,0.0,neutral,negative,0.6529
-AAPL,2026-12-08,12:01AM,Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains,-0.1,negative,neutral,0.6573
-AAPL,2026-12-07,10:34PM,Big Short Investor Steve Eisman Wont Sell Very Expensive Apple Stock  Weighs Musks Telepocalypse And Metas Soaring Costs,-0.21666666666666667,negative,neutral,0.6223
-AAPL,2026-12-07,09:33PM,"Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes  AAPL, AMZN Also Make The List, Says Eric Balchunas",0.0625,positive,neutral,0.7019
-AAPL,2026-12-07,04:24PM,Apple Stock Is Expensive. Don't Sell It.,-0.5,negative,neutral,0.5758
-AAPL,2026-12-07,03:45PM,Apple's iPhone Duo outselling Samsung's foldable phones as wait times decrease,0.0,neutral,positive,0.8725
-AAPL,2026-12-07,03:38PM,"iPhone owners can claim a piece of Apples $250 million Siri settlementand the fewer people who file by Dec. 21, the more everyone gets",0.5,positive,neutral,0.5123
-AAPL,2026-12-07,03:19PM,Brave Sues Google Over Alleged Antitrust Violations,0.35000000000000003,positive,negative,0.9212
-AAPL,2026-12-07,02:43PM,How to Invest Like Warren Buffett: 5 Timeless Lessons,0.0,neutral,neutral,0.9223
-AAPL,2026-12-07,02:27PM,One of America's biggest billboard buyers has plans to spend $700 million on ads next year,0.0,neutral,neutral,0.7749
-AAPL,2026-12-07,12:34PM,"How Apple's stock earned the title of 'super' staple within your portfolio, according to an analyst",0.3333333333333333,positive,neutral,0.6896
-AAPL,2026-12-07,12:03PM,Why Morgan Stanley Prefers a Little-Known AI Supplier Over 'Wildcard' Apple Stock,0.0,neutral,neutral,0.9091
-AAPL,2026-12-07,10:42AM,"Alphabet, Apple, and Amazon Stocks Are Beating the Tech Slump",0.0,neutral,positive,0.8045
-AAPL,2026-12-07,10:39AM,Apple maneuvers in wallet lawsuit,0.0,neutral,neutral,0.7342
-AAPL,2026-12-07,09:46AM,Apple is considering an App Store for AI agents: Report,0.0,neutral,neutral,0.9326
-AAPL,2026-12-07,09:27AM,"Retail investors just cut their Nvidia buying in half, Anthropic by 70%",-0.16666666666666666,negative,negative,0.9318
-AAPL,2026-12-07,07:22AM,Is Apple the new Coca-Cola? Wall Street analyst gives tech stock a surprising new label.,0.3242424242424242,positive,neutral,0.6949
-AAPL,2026-12-07,06:25AM,Skydance Signs Five-Year Television Content Agreement With Frances Mediawan to Expand International Streaming Offering,0.0,neutral,positive,0.9169
-TSLA,2026-12-16,04:06PM,Tesla's Future Hangs on Self-Driving. Europe Is About to Test That Bet.,0.0,neutral,neutral,0.7631
-TSLA,2026-12-16,04:06PM,Carl Icahn Is His Own Company's Worst Enemy in Moody's Downgrade,-0.2,negative,negative,0.6712
-TSLA,2026-12-16,03:19PM,Tesla CEO Elon Musk Eyes FSD Approval In UK By Q1 2027 After EU Greenlight,0.0,neutral,neutral,0.6538
-TSLA,2026-12-16,02:39PM,"Tesla gets approval for cars to go hands-free in Europe, a big win as it tries to revive sales there",0.23333333333333336,positive,positive,0.9439
-TSLA,2026-12-16,02:04PM,Coinbase Rolls Out Dozens of Stock Perps for US Traders,0.0,neutral,neutral,0.9266
-TSLA,2026-12-16,01:18PM,GM's leadership moves hint at CEO Barra's successor,0.0,neutral,neutral,0.5687
-TSLA,2026-12-16,12:53PM,Tesla Quietly Removes China From FSD Subscription List as Europe Gives Musk A Major Win,0.28750000000000003,positive,neutral,0.5915
-TSLA,2026-12-16,12:25PM,Tesla gets green light to sell its assisted driving software across the EU,0.1,positive,positive,0.9037
-TSLA,2026-12-16,11:44AM,"Tesla wins key EU nod for assisted driving tech, a boost in EV battle",0.15,positive,positive,0.9509
-TSLA,2026-12-16,11:06AM,Tesla stock jumps after EU votes to approve Assisted Driving,0.0,neutral,positive,0.4398
-TSLA,2026-12-16,11:01AM,Tesla Stock Higher After EU Approves Assisted Driving,0.25,positive,positive,0.8762
-TSLA,2026-12-16,10:39AM,"GM promotes Sterling Anderson to president, Mark Reuss to vice chair",0.0,neutral,neutral,0.843
-TSLA,2026-12-16,10:28AM,Tesla's Self-Driving Win in Europe Is a Big Win for the Stock,0.5333333333333333,positive,positive,0.914
-TSLA,2026-12-16,10:24AM,Tesla to launch self-driving cars in Europe as UK gets left behind,-0.2,negative,positive,0.568
-TSLA,2026-12-16,09:12AM,Tesla gets green light for assisted driving in all 27 EU countries,0.1,positive,positive,0.8389
-TSLA,2026-12-16,08:31AM,Tesla Becomes First Carmaker To Win EU Approval For Self-Driving Software,0.525,positive,positive,0.8109
-TSLA,2026-12-16,07:30AM,Tesla Says Software Is Ready To Go After Securing Much-Awaited EU Backing For Assisted Driving Rollout,0.2,positive,positive,0.928
-TSLA,2026-12-16,06:54AM,"Oracle, Tesla, Anthropic, Cloudflare, and More Stocks That Explain Today's Market",0.5,positive,neutral,0.946
-TSLA,2026-12-16,06:50AM,How Tesla's Self-Driving Win in Europe Can Boost Earnings,0.8,positive,positive,0.7627
-TSLA,2026-12-16,06:17AM,Europe just cleared Tesla's assisted-driving software - with a few notable catches,0.15,positive,positive,0.5484
-TSLA,2026-12-16,06:02AM,Tesla Gains EU Member State Backing for Wider Rollout of Assisted Driving Technology,0.0,neutral,positive,0.9421
-TSLA,2026-12-16,05:43AM,Tesla stock rises as automaker says Europe has approved assisted driving,0.0,neutral,positive,0.7535
+TSLA,2026-12-16,01:09PM,"Teslas US Sales Set To Fall 10% In 2026, Toyota To Close Gap On GM, Cox Automotive Says",0.0,neutral,negative,0.9617
+TSLA,2026-12-16,12:06PM,"Tesla Seeks Californias Approval To Test Fully Driverless Robotaxis: Willing To Face Same Public Scrutiny As Waymo, Says Analyst",0.08333333333333333,positive,positive,0.8161
+TSLA,2026-12-16,11:17AM,Tesla applies for driverless testing permit in California,0.0,neutral,neutral,0.9058
+TSLA,2026-12-16,10:50AM,TSMC Commits to $22.6B Texas Chip Project. What It Means for Musk's Terafab.,0.0,neutral,neutral,0.8927
+TSLA,2026-12-16,10:37AM,Tesla Stock Wavers As Elon Musk Endorses Optimus Cleaning Crews For Cybercabs,0.0,neutral,negative,0.8735
+TSLA,2026-12-16,10:13AM,Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble,-0.05,neutral,negative,0.7166
+TSLA,2026-12-16,08:31AM,Exclusive: SoftBank-backed Provable adds private trading of tokenized U.S. stocks,0.0,neutral,neutral,0.9286
+TSLA,2026-12-16,07:29AM,What Waits for Tesla CEO Elon Musk on Jan. 3,0.0,neutral,neutral,0.9009
+TSLA,2026-12-16,07:03AM,SpaceX Stock Is at $150 Again and On Track for a 7-Day Win Streak,0.8,positive,positive,0.8898
+TSLA,2026-12-16,06:45AM,"US Traders Can Now Bet on Apple, Nvidia and 55 More Stocks and ETFs Through Coinbase Perps",0.5,positive,neutral,0.8099
+TSLA,2026-12-16,06:06AM,EU approves Teslas self-driving system,0.0,neutral,neutral,0.7116
+TSLA,2026-12-16,04:37AM,Tesla Chairs TSLA Stake Hits $49M With Zero Shares Sold  Morningstar Sees 30% Upside After EU FSD Win,0.8,positive,positive,0.9095
+TSLA,2026-12-15,04:06PM,Tesla's Future Hangs on Self-Driving. Europe Is About to Test That Bet.,0.0,neutral,neutral,0.7631
+TSLA,2026-12-15,04:06PM,Carl Icahn Is His Own Company's Worst Enemy in Moody's Downgrade,-0.2,negative,negative,0.6712
+TSLA,2026-12-15,03:19PM,Tesla CEO Elon Musk Eyes FSD Approval In UK By Q1 2027 After EU Greenlight,0.0,neutral,neutral,0.6538
+TSLA,2026-12-15,02:39PM,"Tesla gets approval for cars to go hands-free in Europe, a big win as it tries to revive sales there",0.23333333333333336,positive,positive,0.9439
+TSLA,2026-12-15,02:04PM,Coinbase Rolls Out Dozens of Stock Perps for US Traders,0.0,neutral,neutral,0.9266
+TSLA,2026-12-15,01:18PM,GM's leadership moves hint at CEO Barra's successor,0.0,neutral,neutral,0.5687
+TSLA,2026-12-15,12:53PM,Tesla Quietly Removes China From FSD Subscription List as Europe Gives Musk A Major Win,0.28750000000000003,positive,neutral,0.5915
+TSLA,2026-12-15,12:25PM,Tesla gets green light to sell its assisted driving software across the EU,0.1,positive,positive,0.9037
+TSLA,2026-12-15,11:44AM,"Tesla wins key EU nod for assisted driving tech, a boost in EV battle",0.15,positive,positive,0.9509
+TSLA,2026-12-15,11:06AM,Tesla stock jumps after EU votes to approve Assisted Driving,0.0,neutral,positive,0.4398
+TSLA,2026-12-15,11:01AM,Tesla Stock Higher After EU Approves Assisted Driving,0.25,positive,positive,0.8762
+TSLA,2026-12-15,10:39AM,"GM promotes Sterling Anderson to president, Mark Reuss to vice chair",0.0,neutral,neutral,0.843
+TSLA,2026-12-15,10:28AM,Tesla's Self-Driving Win in Europe Is a Big Win for the Stock,0.5333333333333333,positive,positive,0.914
+TSLA,2026-12-15,10:24AM,Tesla to launch self-driving cars in Europe as UK gets left behind,-0.2,negative,positive,0.568
+TSLA,2026-12-15,09:12AM,Tesla gets green light for assisted driving in all 27 EU countries,0.1,positive,positive,0.8389
+TSLA,2026-12-15,08:31AM,Tesla Becomes First Carmaker To Win EU Approval For Self-Driving Software,0.525,positive,positive,0.8109
+TSLA,2026-12-15,07:30AM,Tesla Says Software Is Ready To Go After Securing Much-Awaited EU Backing For Assisted Driving Rollout,0.2,positive,positive,0.928
+TSLA,2026-12-15,06:54AM,"Oracle, Tesla, Anthropic, Cloudflare, and More Stocks That Explain Today's Market",0.5,positive,neutral,0.946
+TSLA,2026-12-15,06:50AM,How Tesla's Self-Driving Win in Europe Can Boost Earnings,0.8,positive,positive,0.7627
+TSLA,2026-12-15,06:17AM,Europe just cleared Tesla's assisted-driving software - with a few notable catches,0.15,positive,positive,0.5484
+TSLA,2026-12-15,06:02AM,Tesla Gains EU Member State Backing for Wider Rollout of Assisted Driving Technology,0.0,neutral,positive,0.9421
+TSLA,2026-12-15,05:43AM,Tesla stock rises as automaker says Europe has approved assisted driving,0.0,neutral,positive,0.7535
 TSLA,2026-12-14,08:01PM,Mad Money: Cramer's exclusive with Cloudflare & his take on SpaceX vs. Tesla - Audio Only 12/14/26,-0.3125,negative,neutral,0.939
 TSLA,2026-12-14,05:44PM,Michael Burry Says US Firms Very Much In Bed With China But Pay No Valuation Penalty; Shorts CRBG On AI Data Center Exposure,0.08,positive,neutral,0.7949
 TSLA,2026-12-14,04:04PM,Elon Musk Frames Robotaxi Use As Cheaper Alternative To Vehicle Ownership Even As Tesla Eyes Selling Its Cybercabs,0.0,neutral,positive,0.6451
@@ -187,27 +199,22 @@ TSLA,2026-12-09,03:11PM,"How Tesla and SpaceX came close to merging, and then di
 TSLA,2026-12-09,01:32PM,The 'Magnificent Seven' are not being punished equally by investors. Here's the latest.,0.5,positive,neutral,0.8971
 TSLA,2026-12-09,12:59PM,Tesla looks to build AI lab inside Austins historic Seaholm Power Plant,0.0,neutral,neutral,0.8223
 TSLA,2026-12-09,12:37PM,"Germany Sees Good Chance Of EU Greenlight On Tesla Assisted Driving In Few Days, Ahead Of Musks Timeline Before Q1 2027",0.24999999999999997,positive,positive,0.8975
-TSLA,2026-12-09,11:00AM,See How Musk Could Hit His $1 Trillion Tesla Pay Target,0.0,neutral,neutral,0.8836
-TSLA,2026-12-09,10:41AM,"No Merger, No Problem: SpaceX Will Work With Tesla Even At 'Arm's Length,' CFO Says",0.0,neutral,positive,0.5716
-TSLA,2026-12-09,10:39AM,Rivian takes aim at Tesla FSD with new 'Point-to-Point' self-driving,0.13636363636363635,positive,neutral,0.8346
-TSLA,2026-12-09,09:41AM,"Without A SpaceX Merger, Tesla Faces Pressure From 'Immense Future Cash Burn'",0.0,neutral,negative,0.9585
-TSLA,2026-12-09,09:00AM,Rivians answer to Tesla FSD will unlock another $250M investment from Uber,0.0,neutral,positive,0.6478
-TSLA,2026-12-09,08:01AM,Tesla Stock's SpaceX Premium Is Fading Fast,0.2,positive,negative,0.8355
-TSLA,2026-12-09,07:01AM,"Sell SpaceX Stock, Says Analyst, as Shares are Headed to $100",0.0,neutral,neutral,0.8316
-TSLA,2026-12-09,06:03AM,"President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",0.03333333333333333,neutral,positive,0.6298
-TSLA,2026-12-09,04:01AM,TSLA Stock Slips Overnight: Retail Debates A SpaceX Selloff As The Lockup On Teslas Stake Ends This Month,0.0,neutral,negative,0.9669
-TSLA,2026-12-09,03:30AM,Kalshi Trader Made Nearly $1 Million Betting on Jensen Huangs Return  Now He Sees Tesla-SpaceX Merger Talks Resuming,0.1,positive,positive,0.6045
-TSLA,2026-12-08,11:21PM,"Terafab holds the key to Tesla, SpaceX's future after merger talks collapse",0.0,neutral,neutral,0.8778
-TSLA,2026-12-08,09:13PM,SpaceX CFO Sees A Future With Tesla Even Without A Marriage  One Investor Says 30% Premium Is Still Possible,0.0,neutral,positive,0.7614
-GOOGL,2026-12-16,06:34PM,"DIGITIMES Insight: Marvell shifts scale-up switch chips to Ethernet, squeezing room for native UALink",0.0,neutral,neutral,0.49
-GOOGL,2026-12-16,05:28PM,"Beyond Record IPOs: IFRs US Editor Stephen Lacey, Live at NYSE",0.13636363636363635,positive,neutral,0.9406
-GOOGL,2026-12-16,02:08PM,Meta's Faustian Bargain Is Getting Expensive,-0.5,negative,neutral,0.7262
-GOOGL,2026-12-16,01:31PM,AI Fear Peaks as CAPEX Continues to Surge,0.0,neutral,negative,0.7507
-GOOGL,2026-12-16,12:17PM,"Oracle's backlog and the big contracts behind it, from OpenAI to Google and Meta",-0.2,negative,neutral,0.9452
-GOOGL,2026-12-16,11:05AM,Oracle EPS: Soaring Cloud Revenue & a Path to Positive FCF,0.22727272727272727,positive,positive,0.9378
-GOOGL,2026-12-16,11:03AM,There Are 2 Negatives for This AI Stock in Oracle's Earnings,0.0,neutral,negative,0.7688
-GOOGL,2026-12-16,10:03AM,"How Google's Gemini went from Bard to a free agent, in a timeline since 2023",0.4,positive,neutral,0.923
-GOOGL,2026-12-16,06:06AM,Australia says Big Tech failing to tackle AI-generated child sexual abuse material,0.25,positive,negative,0.9484
+GOOGL,2026-12-16,01:25PM,Remembering the Oracle of Omaha Through the Four Stocks at the Top of the Portfolio He Built,0.5,positive,neutral,0.8826
+GOOGL,2026-12-16,12:25PM,"Alphabet could turn Gemini into a shopping engine, Bank of America says",0.0,neutral,neutral,0.5675
+GOOGL,2026-12-16,11:27AM,How OpenAI's Delayed IPO Could Become a Risk for Oracle Stock,0.0,neutral,neutral,0.5281
+GOOGL,2026-12-16,11:04AM,Google unveils new AI cybersecurity model that it says is so powerful you aren't allowed to use it,0.21818181818181817,positive,neutral,0.777
+GOOGL,2026-12-16,10:55AM,"Nvidia's stock rallies, but the company's challenges are mounting",0.0,neutral,negative,0.6279
+GOOGL,2026-12-16,08:04AM,"Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",0.13636363636363635,positive,neutral,0.6686
+GOOGL,2026-12-16,05:30AM,How Does a Top High-Yield Fund Do It? With Plenty of Stocks and Cash.,0.5,positive,neutral,0.9173
+GOOGL,2026-12-15,06:34PM,"DIGITIMES Insight: Marvell shifts scale-up switch chips to Ethernet, squeezing room for native UALink",0.0,neutral,neutral,0.49
+GOOGL,2026-12-15,05:28PM,"Beyond Record IPOs: IFRs US Editor Stephen Lacey, Live at NYSE",0.13636363636363635,positive,neutral,0.9406
+GOOGL,2026-12-15,02:08PM,Meta's Faustian Bargain Is Getting Expensive,-0.5,negative,neutral,0.7262
+GOOGL,2026-12-15,01:31PM,AI Fear Peaks as CAPEX Continues to Surge,0.0,neutral,negative,0.7507
+GOOGL,2026-12-15,12:17PM,"Oracle's backlog and the big contracts behind it, from OpenAI to Google and Meta",-0.2,negative,neutral,0.9452
+GOOGL,2026-12-15,11:05AM,Oracle EPS: Soaring Cloud Revenue & a Path to Positive FCF,0.22727272727272727,positive,positive,0.9378
+GOOGL,2026-12-15,11:03AM,There Are 2 Negatives for This AI Stock in Oracle's Earnings,0.0,neutral,negative,0.7688
+GOOGL,2026-12-15,10:03AM,"How Google's Gemini went from Bard to a free agent, in a timeline since 2023",0.4,positive,neutral,0.923
+GOOGL,2026-12-15,06:06AM,Australia says Big Tech failing to tackle AI-generated child sexual abuse material,0.25,positive,negative,0.9484
 GOOGL,2026-12-14,11:44PM,Google's new Gemini agent launches in only four countries,0.06818181818181818,positive,neutral,0.9006
 GOOGL,2026-12-14,10:58PM,Nvidia-backed Nscale reportedly discussed Google chip deal,0.0,neutral,neutral,0.8498
 GOOGL,2026-12-14,06:32PM,"Commentary: Institutions need to build up defense against quantum, AI attacks",0.0,neutral,neutral,0.8639
@@ -292,10 +299,3 @@ GOOGL,2026-12-03,08:07AM,Bitcoin Falls to 28-Month Low as Cryptography Fears Rat
 GOOGL,2026-12-03,02:54AM,Meta reportedly eyes TPU lease worth billions of dollars from Crux AI,0.3,positive,neutral,0.8994
 GOOGL,2026-12-02,09:19PM,AWS takes aim at Google with Trainium sales,0.0,neutral,neutral,0.9163
 GOOGL,2026-12-02,09:09PM,Google commits US$17 billion to Georgia data center campus as county tightens rules,-0.1,negative,neutral,0.6198
-GOOGL,2026-12-02,04:07PM,Anthropic: Historic Growth & A Bullish IPO Setup,0.0,neutral,positive,0.9232
-GOOGL,2026-12-02,03:10PM,These are the names supporting another day in the green for the blue-chip Dow,0.024999999999999994,neutral,neutral,0.8917
-GOOGL,2026-12-02,11:59AM,Wall Street Is Betting Big on 2027. What Would Warren Buffett Do?,0.0,neutral,neutral,0.9111
-GOOGL,2026-12-02,09:20AM,Broadcom Earnings Get a Whole Lot More Important With Nvidia in Washington's Crosshairs,0.3666666666666667,positive,neutral,0.7668
-GOOGL,2026-12-02,06:19AM,"What's Ahead for Berkshire After Buffett's Death: Dividend, More Buybacks, Earnings Calls?",0.5,positive,neutral,0.8601
-GOOGL,2026-12-01,08:07PM,Review & Preview: Warren Buffett Dies at 96,0.0,neutral,neutral,0.8742
-GOOGL,2026-12-01,04:30PM,Parents are suing Google to strip its AI tools from schools,0.0,neutral,negative,0.8794
