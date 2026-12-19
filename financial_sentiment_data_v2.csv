@@ -1,6 +1,10 @@
 ticker,date,time,headline,sentiment_score,sentiment_label,finbert_label,finbert_confidence
+AAPL,2026-12-18,07:22PM,"Beyond billions in subsidies: Can Apple, Micron break America's dependence on Asian-made memory?",0.0,neutral,neutral,0.7369
+AAPL,2026-12-18,05:34PM,Apple and 4 More Stocks Get Analyst Attention,0.5,positive,neutral,0.6472
+AAPL,2026-12-18,01:03PM,"Apple's earlier class-action payouts to device owners, from Antennagate to throttling",0.0,neutral,neutral,0.5565
+AAPL,2026-12-18,12:08PM,Wall Street stocks rally rolls on,0.0,neutral,negative,0.6724
+AAPL,2026-12-18,10:08AM,"MU Q1 Earnings: Buybacks, GARP Appeal, & Apple Deal",0.0,neutral,neutral,0.898
 AAPL,2026-12-18,08:38AM,"Senate Democrat Calls on Amazon, Walmart, Nike, Gap Inc. to Tariff Refunds to Consumers",0.0,neutral,neutral,0.6167
-AAPL,2026-12-18,07:09AM,Stocks rise after AI rally fires up Wall Street,0.0,neutral,negative,0.663
 AAPL,2026-12-18,05:49AM,The stock market just staged a monster rally. Don't believe the hype.,0.0,neutral,neutral,0.5551
 AAPL,2026-12-18,04:09AM,Micron stock falls despite handily topping estimates amid high expectations,0.38,positive,negative,0.8755
 AAPL,2026-12-18,04:06AM,"Oracle, Micron Results Boost AI Sentiment  Nvidia Still Under Scanner As More CEO Affairs Come To Light",0.45,positive,negative,0.7867
@@ -95,10 +99,14 @@ AAPL,2026-12-12,12:57AM,"Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, 
 AAPL,2026-12-11,06:15PM,Nvidia Got Cut in Half. The S 500 Barely Flinched,-0.05833333333333333,negative,negative,0.9271
 AAPL,2026-12-11,05:17PM,Weekly Wrap: Bitcoins Struggles Continue As Stock Market Sinks,-0.1,negative,negative,0.9641
 AAPL,2026-12-11,03:39PM,"Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",-0.1,negative,positive,0.5878
-AAPL,2026-12-11,01:54PM,Apples Siri settlement isnt the only payout closing soonhere are 6 more big ones you might qualify for,0.16666666666666666,positive,neutral,0.9222
-AAPL,2026-12-11,12:30PM,"Meta Stock Jumps As JPMorgan Names It Among Top Internet Picks For 2027, Muse Tops EU App Store Charts",0.5,positive,neutral,0.4652
-AAPL,2026-12-11,11:19AM,Nvidia stock tests a 13-year floor at a valuation not seen since 2008,0.0,neutral,positive,0.9152
-AAPL,2026-12-11,11:13AM,Google puts AI on your face with new smart glasses,0.17532467532467533,positive,neutral,0.9098
+TSLA,2026-12-19,07:30AM,"Howard Lutnick Grilled Over Nvidias China Chip Sales, Jassy Warns Of NYC Exit, Musk Maps Out Groks Next Models: Mag 7 Voices This Week",0.0,neutral,neutral,0.7177
+TSLA,2026-12-19,05:30AM,"A $29,990 Car You Don't Even Drive? Meet Tesla's First Cybercab Buyers",0.25,positive,neutral,0.8844
+TSLA,2026-12-18,05:34PM,TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside,0.1,positive,negative,0.6172
+TSLA,2026-12-18,04:42PM,"Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",0.0,neutral,neutral,0.7908
+TSLA,2026-12-18,12:40PM,DRI Stock Jumps On Exclusive Uber Eats Deal: UBER Shares Head For 3-Week Losing Streak Over Tesla Rivalry Concerns,0.0,neutral,negative,0.9546
+TSLA,2026-12-18,12:02PM,Elon Musk Gives Update on Plan for SpaceX and Personal Shares Hes Donating to Trump Accounts for Kids,0.0,neutral,neutral,0.9206
+TSLA,2026-12-18,10:54AM,"Stock Market Stages Powerful Rebound; Oracle, Micron, Tesla In Focus: Weekly Review",0.3,positive,neutral,0.9009
+TSLA,2026-12-18,09:40AM,"Elon Musk Wants Tesla Robotaxis Nationwide, but a Texas Crash Has Disrupted Expansion",0.2,positive,negative,0.9157
 TSLA,2026-12-18,07:48AM,"3 Stocks Ride on SpaceX's Sunday Launch, and TD Cowen Still Sees 47% Upside",0.0,neutral,positive,0.7148
 TSLA,2026-12-18,07:30AM,Tesla pulls robotaxis off faster roads after Cybercab crash near Austin,0.1,positive,negative,0.7705
 TSLA,2026-12-18,07:18AM,Tesla Cybercab Crash Is a Trillion-Dollar Issue,0.0,neutral,neutral,0.7833
@@ -191,14 +199,14 @@ TSLA,2026-12-11,11:42AM,How Tesla and Waymo threaten to topple Uber and Lyft's r
 TSLA,2026-12-11,11:42AM,Elon Musk Couldn't Stop The Blue Wave. Tesla And SpaceX Now Face The Consequences.,0.0,neutral,negative,0.5722
 TSLA,2026-12-11,11:09AM,"Teslas Optimus ambitions are already priced into the stock, Wells Fargo says",0.0,neutral,neutral,0.884
 TSLA,2026-12-11,10:38AM,"Stock Market Tumbles Amid Hawkish Fed, Nvidia Woes; Tesla Dives As SpaceX Talks End: Weekly Review",0.0,neutral,negative,0.7369
-TSLA,2026-12-11,08:43AM,SpaceX Investors Love Talking About ESG. They Have Had Nothing to Say About Ukraine.,0.5,positive,neutral,0.921
-TSLA,2026-12-11,08:31AM,"Wells Fargo cuts Uber, Lyft on Tesla, Waymo robotaxi threat to U.S. rideshare",0.0,neutral,negative,0.8371
-TSLA,2026-12-11,06:47AM,"UBER Stock Nears Two-Year Low As Wells Fargo Warns Of Waymo, Tesla Competition  Downgrades Lyft",0.0,neutral,negative,0.9508
-TSLA,2026-12-11,06:07AM,SpaceX Stock Is a Haven In This Brutal AI Selloff,-0.875,negative,neutral,0.4976
-TSLA,2026-12-11,06:00AM,Tesla's Driver-Assistance Technology Receives 52% Support in European Survey Ahead of Potential EU Approval Vote,0.0,neutral,positive,0.943
-TSLA,2026-12-11,06:00AM,Wall Street was shocked by implosion of SpaceX-Tesla merger  but securities lawyers werent,-0.7,negative,neutral,0.5025
-TSLA,2026-12-11,05:31AM,Tesla Stock Is a Buy Again at This Price,0.0,neutral,neutral,0.8437
-TSLA,2026-12-11,05:06AM,"Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",0.0,neutral,negative,0.9059
+GOOGL,2026-12-19,12:47AM,"Foxconn interview, part 2: Ion traps offer lower cooling barriers as global quantum firms accelerate commercialization",0.0,neutral,positive,0.709
+GOOGL,2026-12-18,05:32PM,"Hagens Berman: Parents Sue Google Alleging Privacy Violations From in-School Services, Including Gemini AI",0.0,neutral,negative,0.953
+GOOGL,2026-12-18,05:24PM,Berkshire Is Losing on Its Lennar Investment. What It Might Do Next.,0.0,neutral,neutral,0.5468
+GOOGL,2026-12-18,05:17PM,The Bond Market Will Send You the Bill,0.0,neutral,neutral,0.9255
+GOOGL,2026-12-18,11:46AM,We Asked AI to Run the 'Buffett Rule.' 10 Stocks That Made the Cut.,0.0,neutral,neutral,0.9004
+GOOGL,2026-12-18,11:20AM,Google releases Gemini Helium to cut coding costs by up to 30%,0.0,neutral,neutral,0.5125
+GOOGL,2026-12-18,11:01AM,Daniela Amodei is the richest self-made woman in the U.S. after Anthropic's IPO,0.0,neutral,neutral,0.852
+GOOGL,2026-12-18,11:00AM,"Google rolls out a faster, cheaper Gemini model as the AI race shifts to price",0.0,neutral,neutral,0.656
 GOOGL,2026-12-18,08:07AM,Reddit's Expiring Google Deal Could Pave the Way for a Bigger AI Business,0.0,neutral,positive,0.7105
 GOOGL,2026-12-18,07:18AM,Tesla Cybercab Crash Is a Trillion-Dollar Issue,0.0,neutral,neutral,0.7833
 GOOGL,2026-12-17,11:11PM,Google's Gemini Titanium finds 100-plus zero-day vulnerabilities in 48 hours,0.0,neutral,neutral,0.7497
@@ -291,11 +299,3 @@ GOOGL,2026-12-05,12:47PM,DIGITIMES Insight: OCP's new AI data center spec opens 
 GOOGL,2026-12-05,05:00AM,You Can Use Market Volatility to Save on Taxes. Here's How.,0.0,neutral,neutral,0.9213
 GOOGL,2026-12-04,05:50PM,We Found a Use for AI: SEC Filings,-0.1,negative,neutral,0.8972
 GOOGL,2026-12-04,02:57PM,"NVIDIA Corp., Microsoft share losses lead Dow's 325-point drop",0.0,neutral,negative,0.9253
-GOOGL,2026-12-04,02:03PM,Google Drops the Biggest Clue Yet That It Is Bringing Ads to Gemini,0.0,neutral,neutral,0.6158
-GOOGL,2026-12-04,12:37PM,"Dow's 185-point drop led by losses for NVIDIA Corp., Microsoft shares",0.0,neutral,negative,0.9686
-GOOGL,2026-12-04,12:11PM,"The biggest corporate espionage cases in US history, from Huawei to Waymo",0.0,neutral,neutral,0.8491
-GOOGL,2026-12-04,11:11AM,No Single Person Will Ever Replace Warren Buffett,0.03571428571428571,neutral,neutral,0.9196
-GOOGL,2026-12-04,10:17AM,TeraWulf Plans $5B Bond Sale to Fund Anthropic Data Center in Kentucky,-0.1,negative,neutral,0.8743
-GOOGL,2026-12-03,10:04PM,US administration officials met with signers of AI accord on Thursday,0.0,neutral,neutral,0.7767
-GOOGL,2026-12-03,08:55PM,"Tech Forum 2027: Google TPU eyes 2029 crossover with Nvidia GPUs, backed by two factors",0.0,neutral,positive,0.5413
-GOOGL,2026-12-03,05:26PM,Hackers could steal your data and unlock it years later - unless a Y2K-style tech overhaul happens,0.0,neutral,neutral,0.8129
