@@ -1,4 +1,9 @@
 ticker,date,time,headline,sentiment_score,sentiment_label,finbert_label,finbert_confidence
+AAPL,2026-12-25,09:34AM,Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.,-0.3,negative,neutral,0.9016
+AAPL,2026-12-25,06:11AM,"$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",0.0,neutral,positive,0.6806
+AAPL,2026-12-25,06:00AM,A Hardware Blitz Would Power Apple's Next Leap,0.0,neutral,neutral,0.799
+AAPL,2026-12-24,01:32PM,"MP Materials (MP): Buy, Hold, or Sell After the Recent Rally in Rare Earth Stocks?",0.15,positive,neutral,0.909
+AAPL,2026-12-24,12:06PM,"Russias Sberbank Launches Bitcoin, Ether Trading in Banking App",0.0,neutral,neutral,0.861
 AAPL,2026-12-24,09:45AM,Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money,-1.0,negative,negative,0.8695
 AAPL,2026-12-24,08:27AM,"Meta Ordered To Halt Smart Glasses Sales In Netherlands  Gene Munster Sees Little To No Impact On Meta, Apple",0.013392857142857137,neutral,negative,0.9012
 AAPL,2026-12-24,08:00AM,Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years,0.4,positive,negative,0.6945
@@ -94,12 +99,11 @@ AAPL,2026-12-16,10:55AM,"Nvidia's stock rallies, but the company's challenges ar
 AAPL,2026-12-16,10:53AM,Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering,0.0,neutral,neutral,0.8928
 AAPL,2026-12-16,10:45AM,Micron and Apple Expand Memory Partnership With $8.5 Billion in Financial Commitments and Virginia Manufacturing Investment,0.0,neutral,positive,0.9338
 AAPL,2026-12-16,10:37AM,"MU Stock Soars on New Apple Deal, but Options Price 8% Micron Earnings Swing",0.13636363636363635,positive,positive,0.4792
-AAPL,2026-12-16,10:14AM,Apple Announced a Memory Deal With Micron. The Chipmaker's Stock is Soaring.,0.0,neutral,positive,0.7412
-AAPL,2026-12-16,10:13AM,Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble,-0.05,neutral,negative,0.7166
-AAPL,2026-12-16,09:56AM,Micron shares climb as Apple signs on for U.S.-made modem memory,0.0,neutral,positive,0.7004
-AAPL,2026-12-16,09:55AM,"Micron, Apple Strike $8.5B US-Made Memory Deal, With Production Set For 2028  MU Stock Surges",0.0,neutral,positive,0.6096
-AAPL,2026-12-16,09:46AM,Micron Stock Price Surges on Reports of $8.5 Billion Memory Deal With Apple,0.0,neutral,negative,0.7904
-TSLA,2026-12-24,10:00AM,"Elon Musk's $29,990 Tesla Cybercab could be a wake-up call for investors",0.0,neutral,neutral,0.8603
+TSLA,2026-12-25,06:11AM,"$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",0.0,neutral,positive,0.6806
+TSLA,2026-12-24,02:08PM,SpaceX stands to be the biggest contributor to the AI buildout - and these stocks could benefit,0.0,neutral,neutral,0.838
+TSLA,2026-12-24,11:31AM,"Teslas First Cybercab Delivery Highlights Lead Over Autonomous Vehicle Rivals, Says Gary Black  Sees SpaceX Merger Talks Resuming After New Year",0.15492424242424244,positive,positive,0.9094
+TSLA,2026-12-24,10:47AM,"Elon Musk's $29,990 Tesla Cybercab could be a wake-up call for investors",0.0,neutral,neutral,0.8603
+TSLA,2026-12-24,10:16AM,Robinhood chief executive lands potential $17 billion pay package,0.0,neutral,positive,0.5939
 TSLA,2026-12-24,09:36AM,Robinhood CEO Vlad Tenev could earn $17 billion in Musk-style pay deal,0.0,neutral,neutral,0.9231
 TSLA,2026-12-24,09:10AM,Nvidia's biggest fans keep buying the dip as the pros turn to Micron,0.0,neutral,neutral,0.7936
 TSLA,2026-12-24,09:00AM,Chipmaker NXP landed Austins biggest office lease of 2026,0.0,neutral,neutral,0.6152
@@ -161,7 +165,7 @@ TSLA,2026-12-18,12:40PM,DRI Stock Jumps On Exclusive Uber Eats Deal: UBER Shares
 TSLA,2026-12-18,12:02PM,Elon Musk Gives Update on Plan for SpaceX and Personal Shares Hes Donating to Trump Accounts for Kids,0.0,neutral,neutral,0.9206
 TSLA,2026-12-18,10:54AM,"Stock Market Stages Powerful Rebound; Oracle, Micron, Tesla In Focus: Weekly Review",0.3,positive,neutral,0.9009
 TSLA,2026-12-18,09:40AM,"Elon Musk Wants Tesla Robotaxis Nationwide, but a Texas Crash Has Disrupted Expansion",0.2,positive,negative,0.9157
-TSLA,2026-12-18,07:48AM,"3 Stocks Ride on SpaceX's Sunday Launch, and TD Cowen Still Sees 47% Upside",0.0,neutral,positive,0.7149
+TSLA,2026-12-18,07:48AM,"3 Stocks Ride on SpaceX's Sunday Launch, and TD Cowen Still Sees 47% Upside",0.0,neutral,positive,0.7148
 TSLA,2026-12-18,07:30AM,Tesla pulls robotaxis off faster roads after Cybercab crash near Austin,0.1,positive,negative,0.7705
 TSLA,2026-12-18,07:18AM,Tesla Cybercab Crash Is a Trillion-Dollar Issue,0.0,neutral,neutral,0.7833
 TSLA,2026-12-18,05:06AM,South Korea to introduce tax credits supporting the domestic EV industry,0.125,positive,positive,0.6619
@@ -195,10 +199,8 @@ TSLA,2026-12-16,07:29AM,What Waits for Tesla CEO Elon Musk on Jan. 3,0.0,neutral
 TSLA,2026-12-16,07:03AM,SpaceX Stock Is at $150 Again and On Track for a 7-Day Win Streak,0.8,positive,positive,0.8898
 TSLA,2026-12-16,06:45AM,"US Traders Can Now Bet on Apple, Nvidia and 55 More Stocks and ETFs Through Coinbase Perps",0.5,positive,neutral,0.8099
 TSLA,2026-12-16,06:06AM,EU approves Teslas self-driving system,0.0,neutral,neutral,0.7116
-TSLA,2026-12-16,04:37AM,Tesla Chairs TSLA Stake Hits $49M With Zero Shares Sold  Morningstar Sees 30% Upside After EU FSD Win,0.8,positive,positive,0.9095
-TSLA,2026-12-15,04:06PM,Tesla's Future Hangs on Self-Driving. Europe Is About to Test That Bet.,0.0,neutral,neutral,0.7631
-TSLA,2026-12-15,04:06PM,Carl Icahn Is His Own Company's Worst Enemy in Moody's Downgrade,-0.2,negative,negative,0.6712
-TSLA,2026-12-15,03:19PM,Tesla CEO Elon Musk Eyes FSD Approval In UK By Q1 2027 After EU Greenlight,0.0,neutral,neutral,0.6538
+GOOGL,2026-12-25,03:00AM,Bull of the Day: Marvell Technology (MRVL),0.0,neutral,neutral,0.7476
+GOOGL,2026-12-24,12:39PM,This Is the Most Important Company for Industrials in 2027,0.45,positive,neutral,0.7492
 GOOGL,2026-12-24,09:45AM,"Dow's 282-point rally led by gains in Salesforce, Visa stocks",0.0,neutral,positive,0.8429
 GOOGL,2026-12-23,02:51PM,Meta headlines Citi's list of top tech picks for 2027 - alongside these under-the-radar stocks,0.5,positive,neutral,0.9155
 GOOGL,2026-12-23,11:55AM,AI is hungry for energy and debt - and individual investors could help feed it in 2027,0.0,neutral,neutral,0.7154
@@ -230,7 +232,7 @@ GOOGL,2026-12-20,07:11PM,"Google brings back Duplex, once an AI ethics flashpoin
 GOOGL,2026-12-20,10:29AM,Berkshire Hathaway's Delta Air Lines Stake Now Tops 10%,0.0,neutral,neutral,0.819
 GOOGL,2026-12-19,12:47AM,"Foxconn interview, part 2: Ion traps offer lower cooling barriers as global quantum firms accelerate commercialization",0.0,neutral,positive,0.709
 GOOGL,2026-12-18,05:32PM,"Hagens Berman: Parents Sue Google Alleging Privacy Violations From in-School Services, Including Gemini AI",0.0,neutral,negative,0.953
-GOOGL,2026-12-18,05:24PM,Berkshire Is Losing on Its Lennar Investment. What It Might Do Next.,0.0,neutral,neutral,0.5469
+GOOGL,2026-12-18,05:24PM,Berkshire Is Losing on Its Lennar Investment. What It Might Do Next.,0.0,neutral,neutral,0.5468
 GOOGL,2026-12-18,05:17PM,The Bond Market Will Send You the Bill,0.0,neutral,neutral,0.9255
 GOOGL,2026-12-18,11:46AM,We Asked AI to Run the 'Buffett Rule.' 10 Stocks That Made the Cut.,0.0,neutral,neutral,0.9004
 GOOGL,2026-12-18,11:20AM,Google releases Gemini Helium to cut coding costs by up to 30%,0.0,neutral,neutral,0.5125
@@ -297,5 +299,3 @@ GOOGL,2026-12-10,12:50PM,"Caterpillar, NVIDIA Corp. share losses contribute to D
 GOOGL,2026-12-10,11:07AM,Big Tech ETF drops as Nvidia shares slump,0.0,neutral,negative,0.938
 GOOGL,2026-12-10,10:44AM,IBM Finally Puts a Price Tag on Its Quantum Computing Opportunity. It's $30 Billion.,0.0,neutral,neutral,0.5989
 GOOGL,2026-12-10,10:19AM,Google Finally Lands a Quantum Computing Deal. Don't Expect a Payoff Soon.,0.0,neutral,positive,0.6217
-GOOGL,2026-12-09,10:47PM,"Estimating Apple Services Revenue Mix, Apple Services Gross Margin Breakdown, Services Revenue Growth Mix",0.0,neutral,neutral,0.9171
-GOOGL,2026-12-09,05:47PM,"Strong Fundamentals, Shaky Sentiment: Navigating the Market-Earnings Divide",0.04999999999999999,neutral,negative,0.8618
