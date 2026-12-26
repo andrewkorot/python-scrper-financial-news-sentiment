@@ -1,4 +1,5 @@
 ticker,date,time,headline,sentiment_score,sentiment_label,finbert_label,finbert_confidence
+AAPL,2026-12-26,09:00AM,Apple and Warren Buffett's Berkshire Hathaway were the AI trade's best hedges in 2026: Chart of the Day,1.0,positive,neutral,0.7166
 AAPL,2026-12-25,09:34AM,Elon Musk Tops The List Of CEOs Companies Can Least Afford To Lose. Here Are The Others.,-0.3,negative,neutral,0.9016
 AAPL,2026-12-25,06:11AM,"$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",0.0,neutral,positive,0.6806
 AAPL,2026-12-25,06:00AM,A Hardware Blitz Would Power Apple's Next Leap,0.0,neutral,neutral,0.799
@@ -98,7 +99,7 @@ AAPL,2026-12-16,11:25AM,Micron Stock Jumps On $8.5 Billion Apple Supply Deal,0.0
 AAPL,2026-12-16,10:55AM,"Nvidia's stock rallies, but the company's challenges are mounting",0.0,neutral,negative,0.6279
 AAPL,2026-12-16,10:53AM,Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering,0.0,neutral,neutral,0.8928
 AAPL,2026-12-16,10:45AM,Micron and Apple Expand Memory Partnership With $8.5 Billion in Financial Commitments and Virginia Manufacturing Investment,0.0,neutral,positive,0.9338
-AAPL,2026-12-16,10:37AM,"MU Stock Soars on New Apple Deal, but Options Price 8% Micron Earnings Swing",0.13636363636363635,positive,positive,0.4792
+TSLA,2026-12-26,07:00AM,Tesla gears up for UK household energy launch,0.0,neutral,neutral,0.8029
 TSLA,2026-12-25,06:11AM,"$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",0.0,neutral,positive,0.6806
 TSLA,2026-12-24,02:08PM,SpaceX stands to be the biggest contributor to the AI buildout - and these stocks could benefit,0.0,neutral,neutral,0.838
 TSLA,2026-12-24,11:31AM,"Teslas First Cybercab Delivery Highlights Lead Over Autonomous Vehicle Rivals, Says Gary Black  Sees SpaceX Merger Talks Resuming After New Year",0.15492424242424244,positive,positive,0.9094
@@ -198,7 +199,7 @@ TSLA,2026-12-16,08:31AM,Exclusive: SoftBank-backed Provable adds private trading
 TSLA,2026-12-16,07:29AM,What Waits for Tesla CEO Elon Musk on Jan. 3,0.0,neutral,neutral,0.9009
 TSLA,2026-12-16,07:03AM,SpaceX Stock Is at $150 Again and On Track for a 7-Day Win Streak,0.8,positive,positive,0.8898
 TSLA,2026-12-16,06:45AM,"US Traders Can Now Bet on Apple, Nvidia and 55 More Stocks and ETFs Through Coinbase Perps",0.5,positive,neutral,0.8099
-TSLA,2026-12-16,06:06AM,EU approves Teslas self-driving system,0.0,neutral,neutral,0.7116
+GOOGL,2026-12-25,09:00PM,"North Korea's Hackers Used American AI to Steal Faces, Files and Crypto",0.0,neutral,negative,0.5119
 GOOGL,2026-12-25,03:00AM,Bull of the Day: Marvell Technology (MRVL),0.0,neutral,neutral,0.7476
 GOOGL,2026-12-24,12:39PM,This Is the Most Important Company for Industrials in 2027,0.45,positive,neutral,0.7492
 GOOGL,2026-12-24,09:45AM,"Dow's 282-point rally led by gains in Salesforce, Visa stocks",0.0,neutral,positive,0.8429
@@ -298,4 +299,3 @@ GOOGL,2026-12-10,01:01PM,Chainlink Launches AI-Backed Service to Settle Predicti
 GOOGL,2026-12-10,12:50PM,"Caterpillar, NVIDIA Corp. share losses contribute to Dow's 1,332-point fall",0.0,neutral,negative,0.9682
 GOOGL,2026-12-10,11:07AM,Big Tech ETF drops as Nvidia shares slump,0.0,neutral,negative,0.938
 GOOGL,2026-12-10,10:44AM,IBM Finally Puts a Price Tag on Its Quantum Computing Opportunity. It's $30 Billion.,0.0,neutral,neutral,0.5989
-GOOGL,2026-12-10,10:19AM,Google Finally Lands a Quantum Computing Deal. Don't Expect a Payoff Soon.,0.0,neutral,positive,0.6217
