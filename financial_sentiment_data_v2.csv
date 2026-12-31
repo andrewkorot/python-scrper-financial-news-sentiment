@@ -1,5 +1,17 @@
 ticker,date,time,headline,sentiment_score,sentiment_label,finbert_label,finbert_confidence
-AAPL,2026-12-30,08:40AM,Wall St set for higher open as AI sector recovers ahead of Fed minutes,0.125,positive,positive,0.5793
+AAPL,2026-12-31,10:00AM,Verizon hiking prices on 11 cellphone plans starting next week - some families could pay $240 more a year,0.16666666666666666,positive,negative,0.8165
+AAPL,2026-12-31,09:00AM,What Apple needs to do - and not just say - about AI in 2027,0.0,neutral,neutral,0.9341
+AAPL,2026-12-31,06:30AM,How One of the Stock Market's Greatest Strengths Could Become Its Biggest Risk,1.0,positive,neutral,0.8568
+AAPL,2026-12-31,06:00AM,Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day,-0.25,negative,negative,0.5048
+AAPL,2026-12-31,06:00AM,"6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more",0.5,positive,neutral,0.8485
+AAPL,2026-12-30,11:09PM,Dan Ives Says MSFT Could Be A $700 Stock Despite A Rough 2026 - Calls It 'Probably The Most Underestimated' Large Cap,0.20476190476190478,positive,neutral,0.8283
+AAPL,2026-12-30,09:44PM,Apple patent suit over DB HiTek-developed image sensor technology on hold pending US review,0.0,neutral,negative,0.8364
+AAPL,2026-12-30,06:51PM,"S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation -  ANT, UBER, INTC, NVDA, SPCX In Focus",0.0,neutral,negative,0.9258
+AAPL,2026-12-30,06:26PM,The Magnificent Seven Are Headed for a Rare Down Year,0.3814814814814815,positive,negative,0.7257
+AAPL,2026-12-30,03:46PM,"'Magnificent Seven' ETF takes a hit, with all but one component down for the session",0.4222222222222222,positive,negative,0.9575
+AAPL,2026-12-30,01:07PM,Intel Reportedly Eyes Acquiring Chip Startup RosaicLabs To Boost CPU Sales,0.0,neutral,positive,0.9135
+AAPL,2026-12-30,12:49PM,Apple's memory costs are surging - why that's a warning for Micron and Samsung,0.0,neutral,negative,0.9321
+AAPL,2026-12-30,12:21PM,Wall St wobbles as AI recovery fizzles out ahead of Fed minutes,0.0,neutral,negative,0.8664
 AAPL,2026-12-30,05:00AM,Space Capital CEO: 10 predictions for the space economy in 2027,0.0,neutral,neutral,0.895
 AAPL,2026-12-30,04:24AM,Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report,0.5,positive,positive,0.5708
 AAPL,2026-12-29,10:47PM,"Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes - PANW, RBLX, AAPL, FTNT In Focus",0.0,neutral,neutral,0.6169
@@ -87,18 +99,31 @@ AAPL,2026-12-18,03:36AM,Apple Emerged As The Unexpected Big Tech Winner  It Now 
 AAPL,2026-12-18,02:40AM,"Apple tightens China account switching with 90-day wait, phone verification",0.0,neutral,neutral,0.7408
 AAPL,2026-12-18,01:32AM,"New Hampshire AG 'Reviewing' Audio Intelligence, Apple Delays Audio Intelligence Features Launch, Next Steps",0.06818181818181818,positive,neutral,0.7739
 AAPL,2026-12-17,05:16PM,Growth Stocks? Value Stocks? Why Long-Term Investors Shouldn't Care.,0.0,neutral,neutral,0.8907
-AAPL,2026-12-17,04:13PM,Micron Stock Falls 5% Despite Record Quarter and $36 Billion Buyback,0.0,neutral,negative,0.9652
-AAPL,2026-12-17,04:07PM,Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites,0.1,positive,positive,0.6962
-AAPL,2026-12-17,04:03PM,"Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally",0.0,neutral,positive,0.7124
-AAPL,2026-12-17,01:00PM,Micron is coming off a freshly inked deal with Apple,0.3,positive,positive,0.5847
-AAPL,2026-12-17,12:13PM,Senator calls on retailers to keep tariff refunds out of executive pay packages,0.0,neutral,negative,0.6125
-AAPL,2026-12-17,11:29AM,Big Tech ETF pops as nearly all of its stocks see large jumps,0.10476190476190476,positive,positive,0.5353
-AAPL,2026-12-17,11:00AM,Micron Earnings Prediction Market Preview: Is the Memory Boom Nearing Its Peak?,0.0,neutral,neutral,0.7783
-AAPL,2026-12-17,10:19AM,Micron stock gains after unveiling $25 billion investment in New York manufacturing,0.13636363636363635,positive,positive,0.7321
-AAPL,2026-12-17,09:43AM,"Nvidia and other chipmaker stocks gain as investors eye Lutnick hearing, Micron earnings",-0.125,negative,negative,0.4694
-AAPL,2026-12-17,08:13AM,"Premarket movers: CarMax jumps; Lennar, MillerKnoll fall",0.0,neutral,neutral,0.7841
-AAPL,2026-12-17,07:52AM,Apple and Micron agree $8.5bn deal for US-made memory chips,0.0,neutral,positive,0.9146
-AAPL,2026-12-17,06:57AM,Apple stock could be in serious trouble in 2027 as these risks loom,-0.26666666666666666,negative,negative,0.9576
+TSLA,2026-12-31,10:51AM,Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta,-0.1,negative,neutral,0.9321
+TSLA,2026-12-31,09:52AM,3 US Auto Stocks to Watch After Trump's 15-Year Chinese Car Ban,0.0,neutral,neutral,0.8594
+TSLA,2026-12-31,08:51AM,3 Catalysts for Tesla Stock in a Big Year Ahead Now SpaceX Merger Is Off the Table,0.0,neutral,neutral,0.6876
+TSLA,2026-12-31,08:32AM,Tesla 2027 valuation stress test: momentum rebuilds but premium remains demanding,0.0,neutral,positive,0.7345
+TSLA,2026-12-31,06:30AM,How One of the Stock Market's Greatest Strengths Could Become Its Biggest Risk,1.0,positive,neutral,0.8568
+TSLA,2026-12-31,06:00AM,"6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more",0.5,positive,neutral,0.8485
+TSLA,2026-12-31,05:45AM,Meet the Hated 8: Wall Street's Most-Loathed Stocks,-0.9,negative,neutral,0.7352
+TSLA,2026-12-31,05:38AM,Musk Says He Resolved Dispute With Anthropic,0.0,neutral,positive,0.414
+TSLA,2026-12-31,05:06AM,Stock Market Today: Trump Drives Markets With Oil and Copper Jump,0.0,neutral,positive,0.5318
+TSLA,2026-12-30,06:50PM,Longtime Tesla Skeptic Says Years Of Underperformance Are Fueling His Newfound Bull Case,0.0,neutral,negative,0.9401
+TSLA,2026-12-30,06:26PM,The Magnificent Seven Are Headed for a Rare Down Year,0.3814814814814815,positive,negative,0.7257
+TSLA,2026-12-30,04:23PM,Stocks drop as AI uncertainty mounts,0.0,neutral,negative,0.923
+TSLA,2026-12-30,03:38PM,Elon Musk Clarifies That He Cut Off Anthropic Usage At SpaceX Over 'Tainted Data',0.0,neutral,negative,0.9616
+TSLA,2026-12-30,02:48PM,Elon Musk's SpaceX Reportedly Got Caught Using Claude to Make Grok Smarter. He Denies It.,0.0,neutral,neutral,0.6793
+TSLA,2026-12-30,02:19PM,"This Fund Manager Says UBER, LYFT Are Being 'Disrupted' Amid Rise In Autonomous Driving",0.4,positive,negative,0.9573
+TSLA,2026-12-30,02:00PM,"Uber, Lyft face robotaxi pressure from Tesla and Waymo",0.0,neutral,negative,0.9256
+TSLA,2026-12-30,01:50PM,Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok,-0.4,negative,neutral,0.8131
+TSLA,2026-12-30,01:17PM,SpaceX shares fall over 3% after Anthropic blocks access to AI models,0.0,neutral,negative,0.9645
+TSLA,2026-12-30,01:07PM,Intel Reportedly Eyes Acquiring Chip Startup RosaicLabs To Boost CPU Sales,0.0,neutral,positive,0.9135
+TSLA,2026-12-30,12:40PM,SpaceX Reportedly Used Claude to Train Grok. Its Anthropic Deal Is Now Awkward.,-0.6,negative,negative,0.5639
+TSLA,2026-12-30,12:20PM,SpaceX Reportedly Cut Off From Anthropic AI Models After Using Claude To Train Grok,0.0,neutral,negative,0.5948
+TSLA,2026-12-30,12:16PM,U.S. Stocks Drop on SpaceX Report,0.0,neutral,negative,0.9588
+TSLA,2026-12-30,12:00PM,"SpaceX covertly used Anthropic AI to train Grok, New York Times reports",0.13636363636363635,positive,neutral,0.8708
+TSLA,2026-12-30,11:40AM,"SpaceX stopped using Anthropic's AI to train Grok after getting caught, NYT reports",0.0,neutral,negative,0.5904
+TSLA,2026-12-30,11:23AM,SpaceX shares fall after report it used Anthropic's AI to train Grok,0.0,neutral,negative,0.9437
 TSLA,2026-12-30,10:32AM,Tesla is headed for its biggest annual stock decline since 2022,0.0,neutral,negative,0.9713
 TSLA,2026-12-30,10:30AM,Tesla stock is headed for its first yearly drop since 2022 as AI and SpaceX merger hopes fade,0.25,positive,negative,0.9718
 TSLA,2026-12-30,08:41AM,Tesla's AI Hype Is Taking a Back Seat-to Car Sales,0.0,neutral,neutral,0.8764
@@ -174,31 +199,14 @@ TSLA,2026-12-22,11:07PM,"NIO Stock Trails TSLA, RIVN, LI In 2026  The EV Maker I
 TSLA,2026-12-22,10:46PM,Moderna Stocks 745% Surge Beats Teslas Historic 2020 Rally  Heres How One Strategist Is Playing MRNA Into 2027,0.0,neutral,neutral,0.8918
 TSLA,2026-12-22,04:47PM,Tesla applies for a permit to test its autonomous vehicles in California. Can it compete with Waymo and Zoox?,0.4,positive,neutral,0.594
 TSLA,2026-12-22,02:36PM,25 Stocks to Buy and Sell New Year's Week,0.13636363636363635,positive,neutral,0.9185
-TSLA,2026-12-22,02:23PM,Illinois doctor's widow sues Tesla over fatal Autopilot crash with semi,0.0,neutral,negative,0.8893
-TSLA,2026-12-22,12:52PM,AI investors are getting way too comfortable with a spending boom that could go wrong,-0.04999999999999999,neutral,negative,0.8711
-TSLA,2026-12-22,11:39AM,Elon Musk called med school pointless. Now Neuralink wants an M.D. to help improve its surgical robot,-0.024999999999999994,neutral,neutral,0.8378
-TSLA,2026-12-22,10:21AM,"Teslas EU Registrations Soar 141% In November, But Piper Sandler Cuts Q4 Delivery Forecast On China Weakness",0.0,neutral,negative,0.8887
-TSLA,2026-12-22,08:41AM,"Nvidia, Alphabet, and SpaceX turned 2026 into a trillion-dollar soap opera: Chart of the Day",0.0,neutral,neutral,0.8979
-TSLA,2026-12-22,08:12AM,Tesla's Sales Surge in Europe Isn't Helping the Stock,0.0,neutral,negative,0.916
-TSLA,2026-12-22,08:06AM,The stock market's Santa Claus rally could finally return after 3 years of coal,0.0,neutral,positive,0.701
-TSLA,2026-12-22,06:00AM,Tesla: 3 wild events that defined an eventful 2026,0.3,positive,neutral,0.923
-TSLA,2026-12-22,05:30AM,Why M&A Will Have Another Blockbuster Year in 2027,0.0,neutral,neutral,0.8146
-TSLA,2026-12-21,07:35PM,Inside the US$60 billion Cursor bet: SpaceX powers the AI competitors Grok struggles to beat,0.0,neutral,neutral,0.7241
-TSLA,2026-12-21,04:03PM,"UBER Stock Faces Concerns Over Terminal Value As Waymo, Tesla Roll Out Robotaxis Faster; Analyst Slashes Price Target",0.0,neutral,negative,0.9655
-TSLA,2026-12-21,04:00PM,Tesla lands $40M state grant for $8B chipmaking expansion at Austin Gigafactory,0.0,neutral,positive,0.8188
-TSLA,2026-12-21,03:27PM,"If Nike Is Booted From The Dow, Here's Who Could Replace It",0.0,neutral,neutral,0.9151
-TSLA,2026-12-21,02:01PM,Volkswagen's Scout Motors Escalates Its Legal War Against Car Dealers,0.2,positive,negative,0.8634
-TSLA,2026-12-21,01:45PM,Tesla Investor Ross Gerber Upgrades FSD Verdict: Pretty Good Becomes Very Good,0.62,positive,positive,0.8454
-TSLA,2026-12-21,12:27PM,Teslas FSD For China-Made EVs Reportedly Under Regulatory Review In South Korea Days After Crucial EU Win,0.4,positive,neutral,0.6333
-TSLA,2026-12-21,11:10AM,NinjaTrader plans more single-stock perps as Nvidia leads early demand,0.3,positive,neutral,0.7099
-TSLA,2026-12-21,08:48AM,"Wall St set to open higher as megacaps, AI stocks fuel year-end rally hopes",0.125,positive,positive,0.8465
-TSLA,2026-12-21,08:10AM,Forget SpaceX-Tesla Stock Is Back Above $400,0.0,neutral,positive,0.5118
-TSLA,2026-12-21,07:19AM,SpaceX Stock Rises Ahead of Key Starship Test. A New Buy Rating Is Helping.,0.06818181818181818,positive,positive,0.9397
-TSLA,2026-12-21,04:06AM,"Retail Therapy  Consumer ETFs Diverge, But KMX, TSLA, FNKO Rally, WOOF, STLA, LEN Stocks Lead The Declines",0.0,neutral,neutral,0.5339
-TSLA,2026-12-21,01:45AM,Tesla's Terafab R&D investment surges to US$8 billion,0.0,neutral,positive,0.9448
-TSLA,2026-12-20,09:23PM,Tom Lee Calls Tesla A Granny Shot As Musk Sees Used Model S And X Outpricing New Ones,0.13636363636363635,positive,positive,0.5202
-TSLA,2026-12-20,09:20PM,"SPCX, NVDA, TSLA, MU, ORCL: Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week",0.0,neutral,neutral,0.8946
-TSLA,2026-12-20,08:20PM,SpaceX's three potential AI chip paths: Taiwan's ASIC firms eye independent development,0.0,neutral,neutral,0.9137
+GOOGL,2026-12-31,09:20AM,"Before the Gemini 4 code theft, past leaks and thefts of tech companies' secrets",-0.25,negative,neutral,0.7715
+GOOGL,2026-12-31,07:40AM,"Google, Meta and TikTok lose bid to block California's social media law for kids under 16",0.03333333333333333,neutral,negative,0.9265
+GOOGL,2026-12-31,06:30AM,How One of the Stock Market's Greatest Strengths Could Become Its Biggest Risk,1.0,positive,neutral,0.8568
+GOOGL,2026-12-31,05:00AM,Netflix Lost Its Halo in 2026. Why 2027 Could Be Its Comeback Year.,0.0,neutral,neutral,0.5866
+GOOGL,2026-12-30,06:26PM,The Magnificent Seven Are Headed for a Rare Down Year,0.3814814814814815,positive,negative,0.7257
+GOOGL,2026-12-30,02:00PM,"Uber, Lyft face robotaxi pressure from Tesla and Waymo",0.0,neutral,negative,0.9256
+GOOGL,2026-12-30,01:59PM,"NVIDIA Corp., Nike share losses contribute to Dow's 513-point fall",0.0,neutral,negative,0.9339
+GOOGL,2026-12-30,12:13PM,"Dow's 368-point fall led by losses for shares of NVIDIA Corp., Nike",0.0,neutral,negative,0.9676
 GOOGL,2026-12-30,10:44AM,"NVIDIA Corp., Nike share losses contribute to Dow's nearly 250-point fall",0.1,positive,negative,0.9465
 GOOGL,2026-12-30,10:01AM,Cybersecurity Stocks Take Charge as Virtual Attacks Mount,0.0,neutral,neutral,0.8601
 GOOGL,2026-12-30,07:36AM,AI Hacks Keep Powering One of the Stock Market's Few Sure Bets,0.15,positive,negative,0.8358
@@ -291,11 +299,3 @@ GOOGL,2026-12-16,05:30AM,How Does a Top High-Yield Fund Do It? With Plenty of St
 GOOGL,2026-12-15,06:34PM,"DIGITIMES Insight: Marvell shifts scale-up switch chips to Ethernet, squeezing room for native UALink",0.0,neutral,neutral,0.49
 GOOGL,2026-12-15,05:28PM,"Beyond Record IPOs: IFRs US Editor Stephen Lacey, Live at NYSE",0.13636363636363635,positive,neutral,0.9406
 GOOGL,2026-12-15,02:08PM,Meta's Faustian Bargain Is Getting Expensive,-0.5,negative,neutral,0.7262
-GOOGL,2026-12-15,01:31PM,AI Fear Peaks as CAPEX Continues to Surge,0.0,neutral,negative,0.7507
-GOOGL,2026-12-15,12:17PM,"Oracle's backlog and the big contracts behind it, from OpenAI to Google and Meta",-0.2,negative,neutral,0.9452
-GOOGL,2026-12-15,11:05AM,Oracle EPS: Soaring Cloud Revenue & a Path to Positive FCF,0.22727272727272727,positive,positive,0.9378
-GOOGL,2026-12-15,11:03AM,There Are 2 Negatives for This AI Stock in Oracle's Earnings,0.0,neutral,negative,0.7688
-GOOGL,2026-12-15,10:03AM,"How Google's Gemini went from Bard to a free agent, in a timeline since 2023",0.4,positive,neutral,0.923
-GOOGL,2026-12-15,06:06AM,Australia says Big Tech failing to tackle AI-generated child sexual abuse material,0.25,positive,negative,0.9484
-GOOGL,2026-12-14,11:44PM,Google's new Gemini agent launches in only four countries,0.06818181818181818,positive,neutral,0.9006
-GOOGL,2026-12-14,10:58PM,Nvidia-backed Nscale reportedly discussed Google chip deal,0.0,neutral,neutral,0.8498
